@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05_053141",
+  "generated_at": "2026-12-06_225516",
   "summary": {
-    "total_rows": 224,
-    "ok_rows": 224,
+    "total_rows": 221,
+    "ok_rows": 221,
     "error_rows": 0
   },
   "grouped": {
@@ -37,20 +37,6 @@
       },
       {
         "roaster": "Market Lane",
-        "source_url": "https://marketlane.com.au/collections/filter-beans/products/guacamaya",
-        "bean_name": "Guacamaya",
-        "roast_profile": "filter",
-        "origin": "Huehuetenango, Guatemala",
-        "price_aud": "24.00",
-        "process": "Washed",
-        "varietal": "Caturra",
-        "flavour_profile": "",
-        "product_url": "https://marketlane.com.au/collections/filter-beans/products/guacamaya",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "Market Lane",
         "source_url": "https://marketlane.com.au/collections/filter-beans/products/el-calagual",
         "bean_name": "El Calagual",
         "roast_profile": "filter",
@@ -60,6 +46,20 @@
         "varietal": "Pache",
         "flavour_profile": "",
         "product_url": "https://marketlane.com.au/collections/filter-beans/products/el-calagual",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "roaster": "Market Lane",
+        "source_url": "https://marketlane.com.au/collections/filter-beans/products/santa-isabel-filter-beans",
+        "bean_name": "Santa Isabel",
+        "roast_profile": "filter",
+        "origin": "Cobán, Guatemala",
+        "price_aud": "24.00",
+        "process": "Washed",
+        "varietal": "Caturra",
+        "flavour_profile": "red plum and caramel",
+        "product_url": "https://marketlane.com.au/collections/filter-beans/products/santa-isabel-filter-beans",
         "status": "ok",
         "error": ""
       },
@@ -191,20 +191,6 @@
       },
       {
         "roaster": "ONA Coffee",
-        "source_url": "https://onacoffee.com.au/products/filter-single-originla-huerta-honduras-washed",
-        "bean_name": "La Huerta, Honduras, Washed",
-        "roast_profile": "filter",
-        "origin": "Central America",
-        "price_aud": "22.00",
-        "process": "Washed",
-        "varietal": "",
-        "flavour_profile": "",
-        "product_url": "https://onacoffee.com.au/products/filter-single-originla-huerta-honduras-washed",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "ONA Coffee",
         "source_url": "https://onacoffee.com.au/products/paragon-filter",
         "bean_name": "Paragon Filter Black",
         "roast_profile": "filter",
@@ -228,20 +214,6 @@
         "varietal": "",
         "flavour_profile": "",
         "product_url": "https://onacoffee.com.au/products/raspberry-candy-filter",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "ONA Coffee",
-        "source_url": "https://onacoffee.com.au/products/filter-yirgacheffe-amederaro-lot-1626-ethiopia-nitrogen-natural-jasper",
-        "bean_name": "Yirgacheffe Amederaro Lot 1626, Ethiopia, Nitrogen Natural Jasper",
-        "roast_profile": "filter",
-        "origin": "Central America",
-        "price_aud": "23.75",
-        "process": "Natural",
-        "varietal": "",
-        "flavour_profile": "of orange soda lifted by tropical fruits",
-        "product_url": "https://onacoffee.com.au/products/filter-yirgacheffe-amederaro-lot-1626-ethiopia-nitrogen-natural-jasper",
         "status": "ok",
         "error": ""
       },
@@ -1201,20 +1173,6 @@
       },
       {
         "roaster": "ONA Coffee",
-        "source_url": "https://onacoffee.com.au/products/espresso-reserve-z-rsoe1",
-        "bean_name": "Thageini Lot 2226, Kenya, CM Washed Indigo",
-        "roast_profile": "espresso",
-        "origin": "South America",
-        "price_aud": "36.00",
-        "process": "Washed",
-        "varietal": "",
-        "flavour_profile": "Berries, Chocolate",
-        "product_url": "https://onacoffee.com.au/products/espresso-reserve-z-rsoe1",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "ONA Coffee",
         "source_url": "https://onacoffee.com.au/products/festive-release-milk-based-blendtrifle",
         "bean_name": "Trifle",
         "roast_profile": "espresso",
@@ -1957,20 +1915,6 @@
       },
       {
         "roaster": "Standing Room Coffee",
-        "source_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
-        "bean_name": "La Soledad, Guatemala, Espresso",
-        "roast_profile": "espresso",
-        "origin": "Guatemala Department",
-        "price_aud": "27.00",
-        "process": "Washed",
-        "varietal": "Bourbon, Caturra",
-        "flavour_profile": "",
-        "product_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "Standing Room Coffee",
         "source_url": "https://standingroomcoffee.com.au/products/airuma-brazil-espresso-copy-2",
         "bean_name": "Sao Judas Tadeu, Brazil, Espresso",
         "roast_profile": "espresso",
@@ -1980,6 +1924,20 @@
         "varietal": "Catuaí",
         "flavour_profile": "",
         "product_url": "https://standingroomcoffee.com.au/products/airuma-brazil-espresso-copy-2",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "roaster": "Standing Room Coffee",
+        "source_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
+        "bean_name": "La Soledad, Guatemala, Espresso",
+        "roast_profile": "espresso",
+        "origin": "Guatemala Department",
+        "price_aud": "27.00",
+        "process": "Washed",
+        "varietal": "Bourbon, Caturra",
+        "flavour_profile": "",
+        "product_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
         "status": "ok",
         "error": ""
       },
@@ -2778,7 +2736,7 @@
         "price_aud": "36.00",
         "process": "Washed",
         "varietal": "Tabi",
-        "flavour_profile": "",
+        "flavour_profile": "Carefully roasted in batches to ensure quality, consistency and great taste in every cup",
         "product_url": "https://vacationcoffee.com.au/products/colombia-tabi-vergara-brothers-special-edition",
         "status": "ok",
         "error": ""
@@ -3224,20 +3182,6 @@
     },
     {
       "roaster": "Market Lane",
-      "source_url": "https://marketlane.com.au/collections/filter-beans/products/guacamaya",
-      "bean_name": "Guacamaya",
-      "roast_profile": "filter",
-      "origin": "Huehuetenango, Guatemala",
-      "price_aud": "24.00",
-      "process": "Washed",
-      "varietal": "Caturra",
-      "flavour_profile": "",
-      "product_url": "https://marketlane.com.au/collections/filter-beans/products/guacamaya",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "Market Lane",
       "source_url": "https://marketlane.com.au/collections/filter-beans/products/el-calagual",
       "bean_name": "El Calagual",
       "roast_profile": "filter",
@@ -3247,6 +3191,20 @@
       "varietal": "Pache",
       "flavour_profile": "",
       "product_url": "https://marketlane.com.au/collections/filter-beans/products/el-calagual",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Market Lane",
+      "source_url": "https://marketlane.com.au/collections/filter-beans/products/santa-isabel-filter-beans",
+      "bean_name": "Santa Isabel",
+      "roast_profile": "filter",
+      "origin": "Cobán, Guatemala",
+      "price_aud": "24.00",
+      "process": "Washed",
+      "varietal": "Caturra",
+      "flavour_profile": "red plum and caramel",
+      "product_url": "https://marketlane.com.au/collections/filter-beans/products/santa-isabel-filter-beans",
       "status": "ok",
       "error": ""
     },
@@ -3952,20 +3910,6 @@
     },
     {
       "roaster": "ONA Coffee",
-      "source_url": "https://onacoffee.com.au/products/filter-single-originla-huerta-honduras-washed",
-      "bean_name": "La Huerta, Honduras, Washed",
-      "roast_profile": "filter",
-      "origin": "Central America",
-      "price_aud": "22.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
-      "product_url": "https://onacoffee.com.au/products/filter-single-originla-huerta-honduras-washed",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "ONA Coffee",
       "source_url": "https://onacoffee.com.au/products/espresso-singleorigin-los-arcos-guatemala-washed",
       "bean_name": "Los Arcos, Guatemala, Washed",
       "roast_profile": "espresso",
@@ -4078,20 +4022,6 @@
     },
     {
       "roaster": "ONA Coffee",
-      "source_url": "https://onacoffee.com.au/products/espresso-reserve-z-rsoe1",
-      "bean_name": "Thageini Lot 2226, Kenya, CM Washed Indigo",
-      "roast_profile": "espresso",
-      "origin": "South America",
-      "price_aud": "36.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "Berries, Chocolate",
-      "product_url": "https://onacoffee.com.au/products/espresso-reserve-z-rsoe1",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "ONA Coffee",
       "source_url": "https://onacoffee.com.au/products/festive-release-milk-based-blendtrifle",
       "bean_name": "Trifle",
       "roast_profile": "espresso",
@@ -4129,20 +4059,6 @@
       "varietal": "",
       "flavour_profile": "Plum, Red Apple",
       "product_url": "https://onacoffee.com.au/products/espresso-single-origin-bruma-colombia-washed",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "ONA Coffee",
-      "source_url": "https://onacoffee.com.au/products/filter-yirgacheffe-amederaro-lot-1626-ethiopia-nitrogen-natural-jasper",
-      "bean_name": "Yirgacheffe Amederaro Lot 1626, Ethiopia, Nitrogen Natural Jasper",
-      "roast_profile": "filter",
-      "origin": "Central America",
-      "price_aud": "23.75",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "of orange soda lifted by tropical fruits",
-      "product_url": "https://onacoffee.com.au/products/filter-yirgacheffe-amederaro-lot-1626-ethiopia-nitrogen-natural-jasper",
       "status": "ok",
       "error": ""
     },
@@ -5730,20 +5646,6 @@
     },
     {
       "roaster": "Standing Room Coffee",
-      "source_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
-      "bean_name": "La Soledad, Guatemala, Espresso",
-      "roast_profile": "espresso",
-      "origin": "Guatemala Department",
-      "price_aud": "27.00",
-      "process": "Washed",
-      "varietal": "Bourbon, Caturra",
-      "flavour_profile": "",
-      "product_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "Standing Room Coffee",
       "source_url": "https://standingroomcoffee.com.au/products/airuma-brazil-espresso-copy-2",
       "bean_name": "Sao Judas Tadeu, Brazil, Espresso",
       "roast_profile": "espresso",
@@ -5767,6 +5669,20 @@
       "varietal": "Local landrace and JARC varieties",
       "flavour_profile": "",
       "product_url": "https://standingroomcoffee.com.au/products/mundayo-natural-ethiopia-filter",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Standing Room Coffee",
+      "source_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
+      "bean_name": "La Soledad, Guatemala, Espresso",
+      "roast_profile": "espresso",
+      "origin": "Guatemala Department",
+      "price_aud": "27.00",
+      "process": "Washed",
+      "varietal": "Bourbon, Caturra",
+      "flavour_profile": "",
+      "product_url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
       "status": "ok",
       "error": ""
     },
@@ -5933,7 +5849,7 @@
       "price_aud": "36.00",
       "process": "Washed",
       "varietal": "Tabi",
-      "flavour_profile": "",
+      "flavour_profile": "Carefully roasted in batches to ensure quality, consistency and great taste in every cup",
       "product_url": "https://vacationcoffee.com.au/products/colombia-tabi-vergara-brothers-special-edition",
       "status": "ok",
       "error": ""

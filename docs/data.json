@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06 14:01",
+  "generated_at": "2026-12-06 22:55",
   "stats": {
     "total": 221,
-    "new": 0,
+    "new": 1,
     "roasters": 18
   },
   "roasters": [
@@ -26,6 +26,18 @@
     "Wood & Co Coffee"
   ],
   "items": [
+    {
+      "roaster": "Market Lane",
+      "bean_name": "Santa Isabel",
+      "url": "https://marketlane.com.au/collections/filter-beans/products/santa-isabel-filter-beans",
+      "roast_profile": "filter",
+      "origin": "Cobán, Guatemala",
+      "price_aud": "24.00",
+      "process": "Washed",
+      "varietal": "Caturra",
+      "flavour_profile": "red plum and caramel",
+      "is_new": true
+    },
     {
       "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
@@ -791,18 +803,6 @@
       "price_aud": "26.00",
       "process": "Washed",
       "varietal": "Caturra & Bourbon",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Market Lane",
-      "bean_name": "Guacamaya",
-      "url": "https://marketlane.com.au/collections/filter-beans/products/guacamaya",
-      "roast_profile": "filter",
-      "origin": "Huehuetenango, Guatemala",
-      "price_aud": "24.00",
-      "process": "Washed",
-      "varietal": "Caturra",
       "flavour_profile": "",
       "is_new": false
     },
