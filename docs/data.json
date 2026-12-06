@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05 05:31",
+  "generated_at": "2026-12-06 14:01",
   "stats": {
-    "total": 224,
-    "new": 5,
+    "total": 221,
+    "new": 0,
     "roasters": 18
   },
   "roasters": [
@@ -26,66 +26,6 @@
     "Wood & Co Coffee"
   ],
   "items": [
-    {
-      "roaster": "Code Black",
-      "bean_name": "Colombia Tres Dragones Natural Espresso - Single Origin",
-      "url": "https://codeblackcoffee.com.au/products/colombia-tres-dragones-natural-espresso-2026-single-origin",
-      "roast_profile": "espresso",
-      "origin": "Colombia",
-      "price_aud": "35.00",
-      "process": "Natural",
-      "varietal": "T",
-      "flavour_profile": "Berries, Chocolate, Citrus, Nutty",
-      "is_new": true
-    },
-    {
-      "roaster": "Code Black",
-      "bean_name": "Colombia Tres Dragones Natural Filter - Single Origin",
-      "url": "https://codeblackcoffee.com.au/products/colombia-tres-dragones-natural-filter-2026-single-origin",
-      "roast_profile": "filter",
-      "origin": "Colombia",
-      "price_aud": "35.00",
-      "process": "Natural",
-      "varietal": "T",
-      "flavour_profile": "Berries, Chocolate, Citrus, Nutty",
-      "is_new": true
-    },
-    {
-      "roaster": "Code Black",
-      "bean_name": "Costa Rica Corazon De Jesus Natural Espresso - Single Origin",
-      "url": "https://codeblackcoffee.com.au/products/costa-rica-corazon-de-jesus-natural-espresso-single-origin-1",
-      "roast_profile": "espresso",
-      "origin": "Costa Rica",
-      "price_aud": "29.00",
-      "process": "Natural",
-      "varietal": "T",
-      "flavour_profile": "Chocolate, Citrus, Nutty",
-      "is_new": true
-    },
-    {
-      "roaster": "Code Black",
-      "bean_name": "Costa Rica Ivan Solis Copey Gesha Red Honey Espresso - Single Origin",
-      "url": "https://codeblackcoffee.com.au/products/costa-rica-ivan-solis-copey-gesha-espresso-single-origin",
-      "roast_profile": "espresso",
-      "origin": "Costa Rica",
-      "price_aud": "45.50",
-      "process": "Honey",
-      "varietal": "T",
-      "flavour_profile": "Berries, Chocolate, Citrus, Nutty, Sweet",
-      "is_new": true
-    },
-    {
-      "roaster": "Code Black",
-      "bean_name": "Costa Rica Ivan Solis Copey Gesha Red Honey Filter - Single Origin",
-      "url": "https://codeblackcoffee.com.au/products/costa-rica-ivan-solis-copey-gesha-red-honey-filter-single-origin",
-      "roast_profile": "filter",
-      "origin": "Costa Rica",
-      "price_aud": "45.50",
-      "process": "Honey",
-      "varietal": "T",
-      "flavour_profile": "Berries, Chocolate, Citrus, Nutty, Sweet",
-      "is_new": true
-    },
     {
       "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
@@ -204,6 +144,66 @@
       "process": "Natural",
       "varietal": "T",
       "flavour_profile": "Berries, Floral, Nutty, Strong, Sweet",
+      "is_new": false
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Tres Dragones Natural Espresso - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/colombia-tres-dragones-natural-espresso-2026-single-origin",
+      "roast_profile": "espresso",
+      "origin": "Colombia",
+      "price_aud": "35.00",
+      "process": "Natural",
+      "varietal": "T",
+      "flavour_profile": "Berries, Chocolate, Citrus, Nutty",
+      "is_new": false
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Tres Dragones Natural Filter - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/colombia-tres-dragones-natural-filter-2026-single-origin",
+      "roast_profile": "filter",
+      "origin": "Colombia",
+      "price_aud": "35.00",
+      "process": "Natural",
+      "varietal": "T",
+      "flavour_profile": "Berries, Chocolate, Citrus, Nutty",
+      "is_new": false
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Costa Rica Corazon De Jesus Natural Espresso - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/costa-rica-corazon-de-jesus-natural-espresso-single-origin-1",
+      "roast_profile": "espresso",
+      "origin": "Costa Rica",
+      "price_aud": "29.00",
+      "process": "Natural",
+      "varietal": "T",
+      "flavour_profile": "Chocolate, Citrus, Nutty",
+      "is_new": false
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Costa Rica Ivan Solis Copey Gesha Red Honey Espresso - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/costa-rica-ivan-solis-copey-gesha-espresso-single-origin",
+      "roast_profile": "espresso",
+      "origin": "Costa Rica",
+      "price_aud": "45.50",
+      "process": "Honey",
+      "varietal": "T",
+      "flavour_profile": "Berries, Chocolate, Citrus, Nutty, Sweet",
+      "is_new": false
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Costa Rica Ivan Solis Copey Gesha Red Honey Filter - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/costa-rica-ivan-solis-copey-gesha-red-honey-filter-single-origin",
+      "roast_profile": "filter",
+      "origin": "Costa Rica",
+      "price_aud": "45.50",
+      "process": "Honey",
+      "varietal": "T",
+      "flavour_profile": "Berries, Chocolate, Citrus, Nutty, Sweet",
       "is_new": false
     },
     {
@@ -1084,18 +1084,6 @@
     },
     {
       "roaster": "ONA Coffee",
-      "bean_name": "La Huerta, Honduras, Washed",
-      "url": "https://onacoffee.com.au/products/filter-single-originla-huerta-honduras-washed",
-      "roast_profile": "filter",
-      "origin": "Central America",
-      "price_aud": "22.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "ONA Coffee",
       "bean_name": "Los Arcos, Guatemala, Washed",
       "url": "https://onacoffee.com.au/products/espresso-singleorigin-los-arcos-guatemala-washed",
       "roast_profile": "espresso",
@@ -1192,18 +1180,6 @@
     },
     {
       "roaster": "ONA Coffee",
-      "bean_name": "Thageini Lot 2226, Kenya, CM Washed Indigo",
-      "url": "https://onacoffee.com.au/products/espresso-reserve-z-rsoe1",
-      "roast_profile": "espresso",
-      "origin": "South America",
-      "price_aud": "36.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "Berries, Chocolate",
-      "is_new": false
-    },
-    {
-      "roaster": "ONA Coffee",
       "bean_name": "Trifle",
       "url": "https://onacoffee.com.au/products/festive-release-milk-based-blendtrifle",
       "roast_profile": "espresso",
@@ -1236,18 +1212,6 @@
       "process": "Washed",
       "varietal": "",
       "flavour_profile": "Plum, Red Apple",
-      "is_new": false
-    },
-    {
-      "roaster": "ONA Coffee",
-      "bean_name": "Yirgacheffe Amederaro Lot 1626, Ethiopia, Nitrogen Natural Jasper",
-      "url": "https://onacoffee.com.au/products/filter-yirgacheffe-amederaro-lot-1626-ethiopia-nitrogen-natural-jasper",
-      "roast_profile": "filter",
-      "origin": "Central America",
-      "price_aud": "23.75",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "of orange soda lifted by tropical fruits",
       "is_new": false
     },
     {
@@ -2351,7 +2315,7 @@
       "price_aud": "36.00",
       "process": "Washed",
       "varietal": "Tabi",
-      "flavour_profile": "",
+      "flavour_profile": "Carefully roasted in batches to ensure quality, consistency and great taste in every cup",
       "is_new": false
     },
     {
