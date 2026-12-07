@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06 22:55",
+  "generated_at": "2026-12-07 09:39",
   "stats": {
-    "total": 221,
-    "new": 1,
+    "total": 220,
+    "new": 7,
     "roasters": 18
   },
   "roasters": [
@@ -27,15 +27,87 @@
   ],
   "items": [
     {
-      "roaster": "Market Lane",
-      "bean_name": "Santa Isabel",
-      "url": "https://marketlane.com.au/collections/filter-beans/products/santa-isabel-filter-beans",
-      "roast_profile": "filter",
-      "origin": "Cobán, Guatemala",
-      "price_aud": "24.00",
+      "roaster": "Padre Coffee",
+      "bean_name": "Burundi, Bumba Washed - Single Origin Espresso",
+      "url": "https://www.padrecoffee.com.au/products/burundi-bumba-single-origin-espresso",
+      "roast_profile": "espresso",
+      "origin": "Burundi",
+      "price_aud": "30.00",
       "process": "Washed",
-      "varietal": "Caturra",
-      "flavour_profile": "red plum and caramel",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Padre Coffee",
+      "bean_name": "Burundi, Bumba Washed - Single Origin Filter",
+      "url": "https://www.padrecoffee.com.au/products/burundi-bumba-single-origin-filter",
+      "roast_profile": "filter",
+      "origin": "Burundi",
+      "price_aud": "30.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Padre Coffee",
+      "bean_name": "Ethiopia, Kayon Mountain Farm Natural - Single Origin Espresso",
+      "url": "https://www.padrecoffee.com.au/products/ethiopia-kayon-mountain-farm-single-origin-espresso",
+      "roast_profile": "espresso",
+      "origin": "Ethiopia",
+      "price_aud": "26.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Padre Coffee",
+      "bean_name": "Ethiopia, Kayon Mountain Farm Natural - Single Origin Filter",
+      "url": "https://www.padrecoffee.com.au/products/ethiopia-kayon-mountain-farm-single-origin-filter",
+      "roast_profile": "filter",
+      "origin": "Ethiopia",
+      "price_aud": "26.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Standing Room Coffee",
+      "bean_name": "Las Lajas Estate, Costa Rica, Espresso",
+      "url": "https://standingroomcoffee.com.au/products/las-lajas-costa-rica-espresso-1",
+      "roast_profile": "espresso",
+      "origin": "Costa Rica",
+      "price_aud": "25.00",
+      "process": "Honey",
+      "varietal": "Common Costa Rican Varieties",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Vacation Coffee",
+      "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | First Roast: 15 December",
+      "url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition-1",
+      "roast_profile": "omni",
+      "origin": "Ethiopia",
+      "price_aud": "36.00",
+      "process": "Anaerobic, Natural",
+      "varietal": "Heirloom, Kurume, Wolisho",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Vacation Coffee",
+      "bean_name": "ETHIOPIA Danche Anaerobic Washed | SPECIAL EDITION | First Roast: 15 December",
+      "url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition",
+      "roast_profile": "omni",
+      "origin": "Ethiopia",
+      "price_aud": "36.00",
+      "process": "Anaerobic, Washed",
+      "varietal": "Heirloom, Kurume, Wolisho",
+      "flavour_profile": "",
       "is_new": true
     },
     {
@@ -832,6 +904,18 @@
     },
     {
       "roaster": "Market Lane",
+      "bean_name": "Santa Isabel",
+      "url": "https://marketlane.com.au/collections/filter-beans/products/santa-isabel-filter-beans",
+      "roast_profile": "filter",
+      "origin": "Cobán, Guatemala",
+      "price_aud": "24.00",
+      "process": "Washed",
+      "varietal": "Caturra",
+      "flavour_profile": "red plum and caramel",
+      "is_new": false
+    },
+    {
+      "roaster": "Market Lane",
       "bean_name": "Seasonal Blend",
       "url": "https://marketlane.com.au/collections/espresso-beans/products/seasonal-blend",
       "roast_profile": "espresso",
@@ -1228,30 +1312,6 @@
     },
     {
       "roaster": "Padre Coffee",
-      "bean_name": "Burundi, Bumba - Single Origin Espresso",
-      "url": "https://www.padrecoffee.com.au/products/burundi-bumba-single-origin-espresso",
-      "roast_profile": "espresso",
-      "origin": "Burundi",
-      "price_aud": "30.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Padre Coffee",
-      "bean_name": "Burundi, Bumba - Single Origin Filter",
-      "url": "https://www.padrecoffee.com.au/products/burundi-bumba-single-origin-filter",
-      "roast_profile": "filter",
-      "origin": "Burundi",
-      "price_aud": "30.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Padre Coffee",
       "bean_name": "Daddy's Girl Espresso Blend",
       "url": "https://www.padrecoffee.com.au/products/daddys-girl-espresso-blend",
       "roast_profile": "espresso",
@@ -1260,30 +1320,6 @@
       "process": "",
       "varietal": "",
       "flavour_profile": "MILK CHOCOLATE, HONEY, HAZELNUT, PLUM",
-      "is_new": false
-    },
-    {
-      "roaster": "Padre Coffee",
-      "bean_name": "Ethiopia, Kayon Mountain Farm - Single Origin Espresso",
-      "url": "https://www.padrecoffee.com.au/products/ethiopia-kayon-mountain-farm-single-origin-espresso",
-      "roast_profile": "espresso",
-      "origin": "Ethiopia",
-      "price_aud": "26.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Padre Coffee",
-      "bean_name": "Ethiopia, Kayon Mountain Farm - Single Origin Filter",
-      "url": "https://www.padrecoffee.com.au/products/ethiopia-kayon-mountain-farm-single-origin-filter",
-      "roast_profile": "filter",
-      "origin": "Ethiopia",
-      "price_aud": "26.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
       "is_new": false
     },
     {
@@ -1440,18 +1476,6 @@
       "process": "Natural",
       "varietal": "",
       "flavour_profile": "of Excellence placements, built on healthy soil, resilient varieties and strict picking standards",
-      "is_new": false
-    },
-    {
-      "roaster": "Proud Mary",
-      "bean_name": "El Salvador | Los Bellotos | Bernardina | Anaerobic Honey Sunset",
-      "url": "https://www.proudmarycoffee.com.au/products/el-salvador-los-bellotos-bernardina-anaerobic-honey-sunset-1",
-      "roast_profile": "",
-      "origin": "El Salvador",
-      "price_aud": "50.00",
-      "process": "Anaerobic, Honey",
-      "varietal": "",
-      "flavour_profile": "",
       "is_new": false
     },
     {
@@ -2163,18 +2187,6 @@
       "is_new": false
     },
     {
-      "roaster": "Standing Room Coffee",
-      "bean_name": "Small Producers of San Antonio, Colombia, Espresso",
-      "url": "https://standingroomcoffee.com.au/products/espresso-draft-country-espresso",
-      "roast_profile": "espresso",
-      "origin": "Colombia State",
-      "price_aud": "25.00",
-      "process": "Washed",
-      "varietal": "Caturra",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
       "roaster": "Stitch Coffee",
       "bean_name": "Black Field Blend",
       "url": "https://stitch.coffee/products/blackfield-blend",
@@ -2418,7 +2430,7 @@
       "roaster": "Vacation Coffee",
       "bean_name": "THE WEEKENDER",
       "url": "https://vacationcoffee.com.au/products/the-weekender",
-      "roast_profile": "",
+      "roast_profile": "omni",
       "origin": "Ethiopia, Kenya",
       "price_aud": "20.00",
       "process": "Washed",
@@ -2568,30 +2580,6 @@
       "process": "Natural",
       "varietal": "Heirloom",
       "flavour_profile": "MANDARIN, HIBISCUS, LIME MERINGUE",
-      "is_new": false
-    },
-    {
-      "roaster": "Wood & Co Coffee",
-      "bean_name": "Asman Gayo, Sumatra Indonesia",
-      "url": "https://woodandcocoffee.com.au/products/asman-gayo-sumatra-indonesia",
-      "roast_profile": "omni",
-      "origin": "Indonesia",
-      "price_aud": "28.00",
-      "process": "Washed, Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Wood & Co Coffee",
-      "bean_name": "Banko Gotiti, Ethiopia",
-      "url": "https://woodandcocoffee.com.au/products/banko-gotiti-ethiopia",
-      "roast_profile": "omni",
-      "origin": "Ethiopia",
-      "price_aud": "28.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
       "is_new": false
     },
     {
