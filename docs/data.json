@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08 05:38",
+  "generated_at": "2026-12-09 02:32",
   "stats": {
-    "total": 218,
-    "new": 2,
+    "total": 220,
+    "new": 4,
     "roasters": 18
   },
   "roasters": [
@@ -27,27 +27,51 @@
   ],
   "items": [
     {
-      "roaster": "ONA Coffee",
-      "bean_name": "Guji Lot 0426, Ethiopia, CM Washed Diamond",
-      "url": "https://onacoffee.com.au/products/espresso-x-rare",
-      "roast_profile": "espresso",
-      "origin": "Central America",
-      "price_aud": "28.00",
-      "process": "Washed",
+      "roaster": "Field Work Coffee",
+      "bean_name": "Israel Hernández",
+      "url": "https://fieldworkcoffee.com.au/products/israel-hernandez",
+      "roast_profile": "filter",
+      "origin": "Finca Buenos Aires in Rioblanco, Tolima, Colombia",
+      "price_aud": "26.00",
+      "process": "",
       "varietal": "",
-      "flavour_profile": "Floral, Fruity",
+      "flavour_profile": "",
       "is_new": true
     },
     {
-      "roaster": "ONA Coffee",
-      "bean_name": "Lamastus Family Estates Torre, Panama, Natural",
-      "url": "https://onacoffee.com.au/products/filter-reserve-w-rsof1",
-      "roast_profile": "filter",
-      "origin": "Central America",
-      "price_aud": "86.50",
+      "roaster": "Proud Mary",
+      "bean_name": "Nicaragua | Los Alpes | Geisha | Natural",
+      "url": "https://www.proudmarycoffee.com.au/products/nicaragua-los-alpes-geisha-natural",
+      "roast_profile": "",
+      "origin": "Nicaragua",
+      "price_aud": "62.00",
       "process": "Natural",
       "varietal": "",
-      "flavour_profile": "Berries, Confectionery, Floral",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Seven Seeds",
+      "bean_name": "Fruit Punch Filter Pack",
+      "url": "https://sevenseeds.com.au/products/fruit-punch-filter-pack-1",
+      "roast_profile": "filter",
+      "origin": "",
+      "price_aud": "27.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Stitch Coffee",
+      "bean_name": "GUATEMALA, EL RANCHO",
+      "url": "https://stitch.coffee/products/guatemala-el-rancho-26",
+      "roast_profile": "omni",
+      "origin": "Guatemala",
+      "price_aud": "28.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "stone fruit, citrus, and pecan",
       "is_new": true
     },
     {
@@ -712,18 +736,6 @@
     },
     {
       "roaster": "Field Work Coffee",
-      "bean_name": "Guarnizo Familia",
-      "url": "https://fieldworkcoffee.com.au/products/guarnizo-familia",
-      "roast_profile": "filter",
-      "origin": "",
-      "price_aud": "26.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Field Work Coffee",
       "bean_name": "House Espresso",
       "url": "https://fieldworkcoffee.com.au/products/house-espresso",
       "roast_profile": "espresso",
@@ -1060,6 +1072,18 @@
     },
     {
       "roaster": "ONA Coffee",
+      "bean_name": "Guji Lot 0426, Ethiopia, CM Washed Diamond",
+      "url": "https://onacoffee.com.au/products/espresso-x-rare",
+      "roast_profile": "espresso",
+      "origin": "Central America",
+      "price_aud": "28.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "Floral, Fruity",
+      "is_new": false
+    },
+    {
+      "roaster": "ONA Coffee",
       "bean_name": "La Falda de Picacho Lot 2, Honduras, Washed",
       "url": "https://onacoffee.com.au/products/espresso-la-falda-de-picacho-lot-2-honduras-washed",
       "roast_profile": "espresso",
@@ -1068,6 +1092,18 @@
       "process": "Washed",
       "varietal": "",
       "flavour_profile": "Chocolate, Chocolate milk, Nutty",
+      "is_new": false
+    },
+    {
+      "roaster": "ONA Coffee",
+      "bean_name": "Lamastus Family Estates Torre, Panama, Natural",
+      "url": "https://onacoffee.com.au/products/filter-reserve-w-rsof1",
+      "roast_profile": "filter",
+      "origin": "Central America",
+      "price_aud": "86.50",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "Berries, Confectionery, Floral",
       "is_new": false
     },
     {
@@ -1756,18 +1792,6 @@
     },
     {
       "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Sleigh Ride Christmas Espresso Blend",
-      "url": "https://www.rumblecoffee.com.au/products/sleigh-ride-christmas-blend",
-      "roast_profile": "espresso",
-      "origin": "",
-      "price_aud": "27.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Rumble Coffee Roasters",
       "bean_name": "Street Fighter Espresso Blend",
       "url": "https://www.rumblecoffee.com.au/products/street-fighter-espresso-blend",
       "roast_profile": "espresso",
@@ -1937,7 +1961,7 @@
     {
       "roaster": "Seven Seeds",
       "bean_name": "Strawberry n' Fizz Filter Pack",
-      "url": "https://sevenseeds.com.au/products/strawberry-n-fizz-filter-pack",
+      "url": "https://sevenseeds.com.au/products/strawberry-n-fizz-filter-pack-1",
       "roast_profile": "filter",
       "origin": "",
       "price_aud": "95.00",
