@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09 02:32",
+  "generated_at": "2026-12-09 23:17",
   "stats": {
-    "total": 220,
-    "new": 4,
+    "total": 222,
+    "new": 2,
     "roasters": 18
   },
   "roasters": [
@@ -27,51 +27,27 @@
   ],
   "items": [
     {
-      "roaster": "Field Work Coffee",
-      "bean_name": "Israel Hernández",
-      "url": "https://fieldworkcoffee.com.au/products/israel-hernandez",
-      "roast_profile": "filter",
-      "origin": "Finca Buenos Aires in Rioblanco, Tolima, Colombia",
-      "price_aud": "26.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": true
-    },
-    {
       "roaster": "Proud Mary",
-      "bean_name": "Nicaragua | Los Alpes | Geisha | Natural",
-      "url": "https://www.proudmarycoffee.com.au/products/nicaragua-los-alpes-geisha-natural",
+      "bean_name": "LIMITED | HOLIDAY BON BON | Variety Pack | 2026",
+      "url": "https://www.proudmarycoffee.com.au/products/christmas-bonbon",
       "roast_profile": "",
-      "origin": "Nicaragua",
-      "price_aud": "62.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": true
-    },
-    {
-      "roaster": "Seven Seeds",
-      "bean_name": "Fruit Punch Filter Pack",
-      "url": "https://sevenseeds.com.au/products/fruit-punch-filter-pack-1",
-      "roast_profile": "filter",
       "origin": "",
-      "price_aud": "27.00",
+      "price_aud": "45.00",
       "process": "",
       "varietal": "",
       "flavour_profile": "",
       "is_new": true
     },
     {
-      "roaster": "Stitch Coffee",
-      "bean_name": "GUATEMALA, EL RANCHO",
-      "url": "https://stitch.coffee/products/guatemala-el-rancho-26",
+      "roaster": "Wood & Co Coffee",
+      "bean_name": "Asman Gayo, Sumatra Indonesia",
+      "url": "https://woodandcocoffee.com.au/products/asman-gayo-sumatra-indonesia",
       "roast_profile": "omni",
-      "origin": "Guatemala",
+      "origin": "Indonesia",
       "price_aud": "28.00",
-      "process": "Washed",
+      "process": "Washed, Natural",
       "varietal": "",
-      "flavour_profile": "stone fruit, citrus, and pecan",
+      "flavour_profile": "",
       "is_new": true
     },
     {
@@ -748,6 +724,18 @@
     },
     {
       "roaster": "Field Work Coffee",
+      "bean_name": "Israel Hernández",
+      "url": "https://fieldworkcoffee.com.au/products/israel-hernandez",
+      "roast_profile": "filter",
+      "origin": "Finca Buenos Aires in Rioblanco, Tolima, Colombia",
+      "price_aud": "26.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Field Work Coffee",
       "bean_name": "Kiruru",
       "url": "https://fieldworkcoffee.com.au/products/kiruru",
       "roast_profile": "filter",
@@ -1100,7 +1088,7 @@
       "url": "https://onacoffee.com.au/products/filter-reserve-w-rsof1",
       "roast_profile": "filter",
       "origin": "Central America",
-      "price_aud": "86.50",
+      "price_aud": "90.00",
       "process": "Natural",
       "varietal": "",
       "flavour_profile": "Berries, Confectionery, Floral",
@@ -1527,6 +1515,18 @@
       "is_new": false
     },
     {
+      "roaster": "Proud Mary",
+      "bean_name": "Nicaragua | Los Alpes | Geisha | Natural",
+      "url": "https://www.proudmarycoffee.com.au/products/nicaragua-los-alpes-geisha-natural",
+      "roast_profile": "",
+      "origin": "Nicaragua",
+      "price_aud": "62.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
       "roaster": "Reuben Hills",
       "bean_name": "ACE",
       "url": "https://www.reubenhills.com.au/products/ace",
@@ -1912,6 +1912,18 @@
     },
     {
       "roaster": "Seven Seeds",
+      "bean_name": "Fruit Punch Filter Pack",
+      "url": "https://sevenseeds.com.au/products/fruit-punch-filter-pack-1",
+      "roast_profile": "filter",
+      "origin": "",
+      "price_aud": "27.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Seven Seeds",
       "bean_name": "Golden Gate Espresso Blend",
       "url": "https://sevenseeds.com.au/products/golden-gate-blend",
       "roast_profile": "espresso",
@@ -2220,6 +2232,18 @@
       "process": "Washed",
       "varietal": "",
       "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Stitch Coffee",
+      "bean_name": "GUATEMALA, EL RANCHO",
+      "url": "https://stitch.coffee/products/guatemala-el-rancho-26",
+      "roast_profile": "omni",
+      "origin": "Guatemala",
+      "price_aud": "28.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "stone fruit, citrus, and pecan",
       "is_new": false
     },
     {
