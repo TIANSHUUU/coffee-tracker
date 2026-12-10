@@ -294,7 +294,7 @@
         "en": "Mostly drunk as a milk coffee — sweet butterscotch up front, with a dark-chocolate, faintly tart finish.\n\nA rare Brazilian Yellow Bourbon, well worth a try."
       },
       "brew": {
-        "method": { "zh": "Baratza 878 · 18g 粉 → 约 36g 出液 · 30 秒", "en": "Baratza 878 · 18g dose → ~36g yield · 30s" }
+        "method": { "zh": "Breville 878 · 18g 粉 → 约 36g 出液 · 30 秒", "en": "Breville 878 · 18g dose → ~36g yield · 30s" }
       },
       "profile": {
         "acidity": "low",
