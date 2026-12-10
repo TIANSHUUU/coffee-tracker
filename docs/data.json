@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09 23:17",
+  "generated_at": "2026-12-10 23:44",
   "stats": {
-    "total": 222,
-    "new": 2,
+    "total": 221,
+    "new": 6,
     "roasters": 18
   },
   "roasters": [
@@ -27,12 +27,60 @@
   ],
   "items": [
     {
-      "roaster": "Proud Mary",
-      "bean_name": "LIMITED | HOLIDAY BON BON | Variety Pack | 2026",
-      "url": "https://www.proudmarycoffee.com.au/products/christmas-bonbon",
-      "roast_profile": "",
+      "roaster": "Commonfolk",
+      "bean_name": "Rocket Flowers",
+      "url": "https://www.commonfolkcoffee.com.au/products/rocket-flowers_26",
+      "roast_profile": "omni",
+      "origin": "Colombia",
+      "price_aud": "28.00",
+      "process": "Anaerobic, Washed, Natural",
+      "varietal": "",
+      "flavour_profile": "Jasmine tea, Bergamot, Guava, Orange Blossom Commonfolk loves a fun coffee name",
+      "is_new": true
+    },
+    {
+      "roaster": "Padre Coffee",
+      "bean_name": "Guatemala, Los Pinos Washed - Single Origin Espresso",
+      "url": "https://www.padrecoffee.com.au/products/guatemala-los-pinos-single-origin-espresso",
+      "roast_profile": "espresso",
+      "origin": "Guatemala",
+      "price_aud": "26.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Padre Coffee",
+      "bean_name": "Guatemala, Los Pinos Washed - Single Origin Filter",
+      "url": "https://www.padrecoffee.com.au/products/guatemala-los-pinos-single-origin-filter",
+      "roast_profile": "filter",
+      "origin": "Guatemala",
+      "price_aud": "26.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Seven Seeds",
+      "bean_name": "Santa Lucia Gesha, Honduras",
+      "url": "https://sevenseeds.com.au/products/santa-lucia-gesha-honduras-20262",
+      "roast_profile": "filter",
+      "origin": "Siguatepeque, Comayagua, Honduras",
+      "price_aud": "49.00",
+      "process": "Fully Washed",
+      "varietal": "Gesha",
+      "flavour_profile": "Honeydew Melon, Cherry, Coconut",
+      "is_new": true
+    },
+    {
+      "roaster": "Wood & Co Coffee",
+      "bean_name": "Jigesa, Guji Ethiopia",
+      "url": "https://woodandcocoffee.com.au/products/jigesa-guji-ethiopia",
+      "roast_profile": "omni",
       "origin": "",
-      "price_aud": "45.00",
+      "price_aud": "28.00",
       "process": "",
       "varietal": "",
       "flavour_profile": "",
@@ -40,12 +88,12 @@
     },
     {
       "roaster": "Wood & Co Coffee",
-      "bean_name": "Asman Gayo, Sumatra Indonesia",
-      "url": "https://woodandcocoffee.com.au/products/asman-gayo-sumatra-indonesia",
+      "bean_name": "San Sebastián | Huila, Colombia",
+      "url": "https://woodandcocoffee.com.au/products/san-sebastian",
       "roast_profile": "omni",
-      "origin": "Indonesia",
+      "origin": "Colombia",
       "price_aud": "28.00",
-      "process": "Washed, Natural",
+      "process": "Washed",
       "varietal": "",
       "flavour_profile": "",
       "is_new": true
@@ -939,18 +987,6 @@
       "is_new": false
     },
     {
-      "roaster": "Mecca Coffee",
-      "bean_name": "Saul Murcia | El Salvador",
-      "url": "https://www.mecca.coffee/products/saul-murcia-el-salvador",
-      "roast_profile": "omni",
-      "origin": "Chalatenango, El Salvador",
-      "price_aud": "34.90",
-      "process": "Natural",
-      "varietal": "Pacamara",
-      "flavour_profile": "Honeydew & Green Grape",
-      "is_new": false
-    },
-    {
       "roaster": "ONA Coffee",
       "bean_name": "Aspen",
       "url": "https://onacoffee.com.au/products/aspen",
@@ -1492,6 +1528,18 @@
     },
     {
       "roaster": "Proud Mary",
+      "bean_name": "LIMITED | HOLIDAY BON BON | Variety Pack | 2026",
+      "url": "https://www.proudmarycoffee.com.au/products/christmas-bonbon",
+      "roast_profile": "",
+      "origin": "",
+      "price_aud": "45.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Proud Mary",
       "bean_name": "Magic Pudding | Limited Edition Blend",
       "url": "https://www.proudmarycoffee.com.au/products/magic-pudding-limited-edition-blend",
       "roast_profile": "omni",
@@ -1617,18 +1665,6 @@
       "roast_profile": "espresso",
       "origin": "Brazil, Ethiopia",
       "price_aud": "19.50",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Christmas Coffee Blend Gift Pack",
-      "url": "https://www.rumblecoffee.com.au/products/christmas-coffee-blend-gift-pack",
-      "roast_profile": "omni",
-      "origin": "",
-      "price_aud": "49.00",
       "process": "",
       "varietal": "",
       "flavour_profile": "",
@@ -1852,18 +1888,6 @@
     },
     {
       "roaster": "Seven Seeds",
-      "bean_name": "Bekele Belaycho, Ethiopia",
-      "url": "https://sevenseeds.com.au/products/bekele-belaycho-ethiopia-2026",
-      "roast_profile": "omni",
-      "origin": "Bensa, Sidama, Ethiopia",
-      "price_aud": "29.00",
-      "process": "Natural",
-      "varietal": "Mix Variety",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Seven Seeds",
       "bean_name": "Christmas Cake Espresso Blend",
       "url": "https://sevenseeds.com.au/products/christmas-cake-espresso-blend2026",
       "roast_profile": "espresso",
@@ -1944,18 +1968,6 @@
       "process": "Fully Washed",
       "varietal": "Mix of 74110, 74165",
       "flavour_profile": "Black tea, Lemonade, Toffee",
-      "is_new": false
-    },
-    {
-      "roaster": "Seven Seeds",
-      "bean_name": "Santa Lucia Yellow Pacamara, Honduras",
-      "url": "https://sevenseeds.com.au/products/santa-lucia-yellow-pac-honduras-2026",
-      "roast_profile": "omni",
-      "origin": "Siguatepeque, Comayagua, Honduras",
-      "price_aud": "39.00",
-      "process": "Fully Washed",
-      "varietal": "Yellow Pacamara",
-      "flavour_profile": "Guava, Granita, Green Mango",
       "is_new": false
     },
     {
@@ -2608,12 +2620,12 @@
     },
     {
       "roaster": "Wood & Co Coffee",
-      "bean_name": "Black Friday — Six Months of Coffee 1kg",
-      "url": "https://woodandcocoffee.com.au/products/black-friday-six-months-of-coffee",
+      "bean_name": "Asman Gayo, Sumatra Indonesia",
+      "url": "https://woodandcocoffee.com.au/products/asman-gayo-sumatra-indonesia",
       "roast_profile": "omni",
-      "origin": "",
-      "price_aud": "360.00",
-      "process": "",
+      "origin": "Indonesia",
+      "price_aud": "28.00",
+      "process": "Washed, Natural",
       "varietal": "",
       "flavour_profile": "",
       "is_new": false
@@ -2626,30 +2638,6 @@
       "origin": "Kenya",
       "price_aud": "28.00",
       "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Wood & Co Coffee",
-      "bean_name": "El Roble, Salvador",
-      "url": "https://woodandcocoffee.com.au/products/elroble",
-      "roast_profile": "omni",
-      "origin": "El Salvador",
-      "price_aud": "28.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Wood & Co Coffee",
-      "bean_name": "Ismael Aguilar , Salvador",
-      "url": "https://woodandcocoffee.com.au/products/ismael-aguilar",
-      "roast_profile": "omni",
-      "origin": "El Salvador",
-      "price_aud": "32.00",
-      "process": "Washed",
       "varietal": "",
       "flavour_profile": "",
       "is_new": false
