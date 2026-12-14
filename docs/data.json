@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14 15:27",
+  "generated_at": "2026-12-14 23:39",
   "stats": {
-    "total": 212,
-    "new": 1,
+    "total": 210,
+    "new": 2,
     "roasters": 18
   },
   "roasters": [
@@ -27,12 +27,24 @@
   ],
   "items": [
     {
+      "roaster": "ONA Coffee",
+      "bean_name": "Guji Lot 0426, Ethiopia, CM Diamond",
+      "url": "https://onacoffee.com.au/products/espresso-x-rare",
+      "roast_profile": "espresso",
+      "origin": "Central America",
+      "price_aud": "28.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "Floral, Fruity",
+      "is_new": true
+    },
+    {
       "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Christmas Coffee Blend Gift Pack",
-      "url": "https://www.rumblecoffee.com.au/products/christmas-coffee-blend-gift-pack",
-      "roast_profile": "omni",
-      "origin": "",
-      "price_aud": "49.00",
+      "bean_name": "Rwanda Faustin Ribilimana Filter",
+      "url": "https://www.rumblecoffee.com.au/products/rwanda-faustin-ribilimana",
+      "roast_profile": "filter",
+      "origin": "Rwanda",
+      "price_aud": "26.00",
       "process": "",
       "varietal": "",
       "flavour_profile": "",
@@ -940,18 +952,6 @@
     },
     {
       "roaster": "ONA Coffee",
-      "bean_name": "Bridazul Lot 802, Nicaragua, Supernatural",
-      "url": "https://onacoffee.com.au/products/filter-single-origin-el-avion-nicaragua-cm-natural-indigo",
-      "roast_profile": "filter",
-      "origin": "Central America",
-      "price_aud": "22.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "Chocolate, Purple fruit, Winey",
-      "is_new": false
-    },
-    {
-      "roaster": "ONA Coffee",
       "bean_name": "Chilling Rock Pack Espresso",
       "url": "https://onacoffee.com.au/products/chilling-rock-pack-esp",
       "roast_profile": "espresso",
@@ -1020,18 +1020,6 @@
       "process": "",
       "varietal": "",
       "flavour_profile": "Berries, Chocolate",
-      "is_new": false
-    },
-    {
-      "roaster": "ONA Coffee",
-      "bean_name": "Guji Lot 0426, Ethiopia, CM Washed Diamond",
-      "url": "https://onacoffee.com.au/products/espresso-x-rare",
-      "roast_profile": "espresso",
-      "origin": "Central America",
-      "price_aud": "28.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "Floral, Fruity",
       "is_new": false
     },
     {
@@ -1576,24 +1564,24 @@
     },
     {
       "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Colombia Linarco Rodriguez Pink Bourbon Filter",
-      "url": "https://www.rumblecoffee.com.au/products/colombia-linarco-rodriguez-pink-bourbon",
-      "roast_profile": "filter",
-      "origin": "Colombia",
-      "price_aud": "31.00",
-      "process": "Washed",
+      "bean_name": "Christmas Coffee Blend Gift Pack",
+      "url": "https://www.rumblecoffee.com.au/products/christmas-coffee-blend-gift-pack",
+      "roast_profile": "omni",
+      "origin": "",
+      "price_aud": "49.00",
+      "process": "",
       "varietal": "",
       "flavour_profile": "",
       "is_new": false
     },
     {
       "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Ethiopia Hadeso Filter",
-      "url": "https://www.rumblecoffee.com.au/products/ethiopia-hadeso",
+      "bean_name": "Colombia Linarco Rodriguez Pink Bourbon Filter",
+      "url": "https://www.rumblecoffee.com.au/products/colombia-linarco-rodriguez-pink-bourbon",
       "roast_profile": "filter",
-      "origin": "Ethiopia",
-      "price_aud": "25.00",
-      "process": "Washed, Natural",
+      "origin": "Colombia",
+      "price_aud": "31.00",
+      "process": "Washed",
       "varietal": "",
       "flavour_profile": "",
       "is_new": false
@@ -1680,18 +1668,6 @@
       "process": "",
       "varietal": "",
       "flavour_profile": "chocolate, hazelnut and fudge",
-      "is_new": false
-    },
-    {
-      "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Rwanda Faustin Ribilimana",
-      "url": "https://www.rumblecoffee.com.au/products/rwanda-faustin-ribilimana",
-      "roast_profile": "filter",
-      "origin": "Rwanda",
-      "price_aud": "26.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
       "is_new": false
     },
     {
