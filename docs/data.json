@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14 03:35",
+  "generated_at": "2026-12-14 15:27",
   "stats": {
     "total": 212,
-    "new": 3,
+    "new": 1,
     "roasters": 18
   },
   "roasters": [
@@ -27,36 +27,12 @@
   ],
   "items": [
     {
-      "roaster": "Proud Mary",
-      "bean_name": "El Salvador | El Angel | SL-28 | Natural",
-      "url": "https://www.proudmarycoffee.com.au/products/el-salvador-el-angel-sl-28-natural",
-      "roast_profile": "",
-      "origin": "El Salvador",
-      "price_aud": "60.00",
-      "process": "Natural",
-      "varietal": "Red and Orange Bourbon, Pacamara, SL-28, and Geisha",
-      "flavour_profile": "",
-      "is_new": true
-    },
-    {
       "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Rwanda Faustin Ribilimana",
-      "url": "https://www.rumblecoffee.com.au/products/rwanda-faustin-ribilimana",
-      "roast_profile": "filter",
-      "origin": "Rwanda",
-      "price_aud": "26.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": true
-    },
-    {
-      "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Sleigh Ride Christmas Espresso Blend",
-      "url": "https://www.rumblecoffee.com.au/products/sleigh-ride-christmas-blend",
-      "roast_profile": "espresso",
+      "bean_name": "Christmas Coffee Blend Gift Pack",
+      "url": "https://www.rumblecoffee.com.au/products/christmas-coffee-blend-gift-pack",
+      "roast_profile": "omni",
       "origin": "",
-      "price_aud": "27.00",
+      "price_aud": "49.00",
       "process": "",
       "varietal": "",
       "flavour_profile": "",
@@ -1420,6 +1396,18 @@
     },
     {
       "roaster": "Proud Mary",
+      "bean_name": "El Salvador | El Angel | SL-28 | Natural",
+      "url": "https://www.proudmarycoffee.com.au/products/el-salvador-el-angel-sl-28-natural",
+      "roast_profile": "",
+      "origin": "El Salvador",
+      "price_aud": "60.00",
+      "process": "Natural",
+      "varietal": "Red and Orange Bourbon, Pacamara, SL-28, and Geisha",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Proud Mary",
       "bean_name": "Ghost Rider",
       "url": "https://www.proudmarycoffee.com.au/products/ghost-rider",
       "roast_profile": "omni",
@@ -1485,18 +1473,6 @@
       "roast_profile": "omni",
       "origin": "Nicaragua",
       "price_aud": "35.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Proud Mary",
-      "bean_name": "Nicaragua | Los Alpes | Geisha | Natural",
-      "url": "https://www.proudmarycoffee.com.au/products/nicaragua-los-alpes-geisha-natural",
-      "roast_profile": "",
-      "origin": "Nicaragua",
-      "price_aud": "62.00",
       "process": "Natural",
       "varietal": "",
       "flavour_profile": "",
@@ -1708,6 +1684,18 @@
     },
     {
       "roaster": "Rumble Coffee Roasters",
+      "bean_name": "Rwanda Faustin Ribilimana",
+      "url": "https://www.rumblecoffee.com.au/products/rwanda-faustin-ribilimana",
+      "roast_profile": "filter",
+      "origin": "Rwanda",
+      "price_aud": "26.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Rumble Coffee Roasters",
       "bean_name": "Shadow Boxer Espresso Blend",
       "url": "https://www.rumblecoffee.com.au/products/shadow-boxer-espresso-blend",
       "roast_profile": "espresso",
@@ -1749,6 +1737,18 @@
       "roast_profile": "filter",
       "origin": "",
       "price_aud": "50.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Rumble Coffee Roasters",
+      "bean_name": "Sleigh Ride Christmas Espresso Blend",
+      "url": "https://www.rumblecoffee.com.au/products/sleigh-ride-christmas-blend",
+      "roast_profile": "espresso",
+      "origin": "",
+      "price_aud": "27.00",
       "process": "",
       "varietal": "",
       "flavour_profile": "",
