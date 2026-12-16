@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14 23:39",
+  "generated_at": "2026-12-16 11:04",
   "stats": {
-    "total": 210,
-    "new": 2,
+    "total": 212,
+    "new": 5,
     "roasters": 18
   },
   "roasters": [
@@ -27,26 +27,62 @@
   ],
   "items": [
     {
-      "roaster": "ONA Coffee",
-      "bean_name": "Guji Lot 0426, Ethiopia, CM Diamond",
-      "url": "https://onacoffee.com.au/products/espresso-x-rare",
-      "roast_profile": "espresso",
-      "origin": "Central America",
-      "price_aud": "28.00",
-      "process": "",
+      "roaster": "Proud Mary",
+      "bean_name": "Nicaragua | Buenos Aires | Maracaturra | Natural",
+      "url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maracaturra-natural-2",
+      "roast_profile": "omni",
+      "origin": "Nicaragua",
+      "price_aud": "38.00",
+      "process": "Natural",
       "varietal": "",
-      "flavour_profile": "Floral, Fruity",
+      "flavour_profile": "of Excellence, recognising",
       "is_new": true
     },
     {
-      "roaster": "Rumble Coffee Roasters",
-      "bean_name": "Rwanda Faustin Ribilimana Filter",
-      "url": "https://www.rumblecoffee.com.au/products/rwanda-faustin-ribilimana",
-      "roast_profile": "filter",
-      "origin": "Rwanda",
-      "price_aud": "26.00",
+      "roaster": "Seven Seeds",
+      "bean_name": "San Francisco, Mexico",
+      "url": "https://sevenseeds.com.au/products/san-francisco-mexico-2026",
+      "roast_profile": "omni",
+      "origin": "Ozolotepec, Oaxaca, Mexico",
+      "price_aud": "31.00",
+      "process": "Fully Washed",
+      "varietal": "Bourbon, Typica",
+      "flavour_profile": "Cherry, Apricot, Strawberry Soda",
+      "is_new": true
+    },
+    {
+      "roaster": "Stitch Coffee",
+      "bean_name": "ETHIOPIA, BILOYA VILLAGE",
+      "url": "https://stitch.coffee/products/ethiopia-biloya-village-26",
+      "roast_profile": "omni",
+      "origin": "Ethiopia",
+      "price_aud": "30.00",
       "process": "",
       "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Vacation Coffee",
+      "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | Next Roast: 05 January",
+      "url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition-1",
+      "roast_profile": "omni",
+      "origin": "Ethiopia",
+      "price_aud": "36.00",
+      "process": "Anaerobic, Natural",
+      "varietal": "Heirloom, Kurume, Wolisho",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Vacation Coffee",
+      "bean_name": "ETHIOPIA Danche Anaerobic Washed | SPECIAL EDITION | Next Roast: 05 January",
+      "url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition",
+      "roast_profile": "omni",
+      "origin": "Ethiopia",
+      "price_aud": "36.00",
+      "process": "Anaerobic, Washed",
+      "varietal": "Heirloom, Kurume, Wolisho",
       "flavour_profile": "",
       "is_new": true
     },
@@ -774,7 +810,7 @@
       "roaster": "Market Lane",
       "bean_name": "Hadeso",
       "url": "https://marketlane.com.au/collections/espresso-beans/products/hadeso",
-      "roast_profile": "omni",
+      "roast_profile": "espresso",
       "origin": "Shakisso, Guji, Ethiopia",
       "price_aud": "28.00",
       "process": "Washed",
@@ -1024,6 +1060,18 @@
     },
     {
       "roaster": "ONA Coffee",
+      "bean_name": "Guji Lot 0426, Ethiopia, CM Diamond",
+      "url": "https://onacoffee.com.au/products/espresso-x-rare",
+      "roast_profile": "espresso",
+      "origin": "Central America",
+      "price_aud": "28.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "Floral, Fruity",
+      "is_new": false
+    },
+    {
+      "roaster": "ONA Coffee",
       "bean_name": "La Falda de Picacho Lot 2, Honduras, Washed",
       "url": "https://onacoffee.com.au/products/espresso-la-falda-de-picacho-lot-2-honduras-washed",
       "roast_profile": "espresso",
@@ -1053,18 +1101,6 @@
       "roast_profile": "",
       "origin": "",
       "price_aud": "95.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "ONA Coffee",
-      "bean_name": "Paragon Filter Black",
-      "url": "https://onacoffee.com.au/products/paragon-filter",
-      "roast_profile": "filter",
-      "origin": "",
-      "price_aud": "179.95",
       "process": "",
       "varietal": "",
       "flavour_profile": "",
@@ -1455,18 +1491,6 @@
       "is_new": false
     },
     {
-      "roaster": "Proud Mary",
-      "bean_name": "Nicaragua | Buenos Aires | Maragogipe | Natural",
-      "url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maragogipe-natural",
-      "roast_profile": "omni",
-      "origin": "Nicaragua",
-      "price_aud": "35.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
       "roaster": "Reuben Hills",
       "bean_name": "ACE",
       "url": "https://www.reubenhills.com.au/products/ace",
@@ -1672,6 +1696,18 @@
     },
     {
       "roaster": "Rumble Coffee Roasters",
+      "bean_name": "Rwanda Faustin Ribilimana Filter",
+      "url": "https://www.rumblecoffee.com.au/products/rwanda-faustin-ribilimana",
+      "roast_profile": "filter",
+      "origin": "Rwanda",
+      "price_aud": "26.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Rumble Coffee Roasters",
       "bean_name": "Shadow Boxer Espresso Blend",
       "url": "https://www.rumblecoffee.com.au/products/shadow-boxer-espresso-blend",
       "roast_profile": "espresso",
@@ -1776,6 +1812,18 @@
       "process": "Fully Washed",
       "varietal": "Ateng, Bor bor, Timor and Catimor",
       "flavour_profile": "Berry Jelly, Stone Fruits, Mango",
+      "is_new": false
+    },
+    {
+      "roaster": "Seven Seeds",
+      "bean_name": "Asman Arianto, Indonesia",
+      "url": "https://sevenseeds.com.au/products/asman-arianto-indonesia-natural-2026",
+      "roast_profile": "omni",
+      "origin": "Takengon, Ache, Indonesia",
+      "price_aud": "29.00",
+      "process": "Natural",
+      "varietal": "Ateng, Bor bor, Timor and Catimor",
+      "flavour_profile": "Fruit punch, Strawberry, Zooper Dooper",
       "is_new": false
     },
     {
@@ -2195,30 +2243,6 @@
       "price_aud": "21.00",
       "process": "Honey",
       "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Vacation Coffee",
-      "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | First Roast: 15 December",
-      "url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition-1",
-      "roast_profile": "omni",
-      "origin": "Ethiopia",
-      "price_aud": "36.00",
-      "process": "Anaerobic, Natural",
-      "varietal": "Heirloom, Kurume, Wolisho",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Vacation Coffee",
-      "bean_name": "ETHIOPIA Danche Anaerobic Washed | SPECIAL EDITION | First Roast: 15 December",
-      "url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition",
-      "roast_profile": "omni",
-      "origin": "Ethiopia",
-      "price_aud": "36.00",
-      "process": "Anaerobic, Washed",
-      "varietal": "Heirloom, Kurume, Wolisho",
       "flavour_profile": "",
       "is_new": false
     },
