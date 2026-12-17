@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14_233938",
+  "generated_at": "2026-12-17_092641",
   "summary": {
-    "total_rows": 210,
-    "ok_rows": 210,
+    "total_rows": 214,
+    "ok_rows": 214,
     "error_rows": 0
   },
   "grouped": {
@@ -191,20 +191,6 @@
       },
       {
         "roaster": "ONA Coffee",
-        "source_url": "https://onacoffee.com.au/products/paragon-filter",
-        "bean_name": "Paragon Filter Black",
-        "roast_profile": "filter",
-        "origin": "",
-        "price_aud": "179.95",
-        "process": "",
-        "varietal": "",
-        "flavour_profile": "",
-        "product_url": "https://onacoffee.com.au/products/paragon-filter",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "ONA Coffee",
         "source_url": "https://onacoffee.com.au/products/raspberry-candy-filter",
         "bean_name": "Raspberry Candy Filter",
         "roast_profile": "filter",
@@ -214,20 +200,6 @@
         "varietal": "",
         "flavour_profile": "",
         "product_url": "https://onacoffee.com.au/products/raspberry-candy-filter",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "ONA Coffee",
-        "source_url": "https://onacoffee.com.au/products/filter-single-origin-yirgacheffe-koke-shalaye-g1-ethiopia-washed",
-        "bean_name": "Yirgacheffe Koke Shalaye G1, Ethiopia, Washed",
-        "roast_profile": "filter",
-        "origin": "East Africa",
-        "price_aud": "22.00",
-        "process": "Washed",
-        "varietal": "",
-        "flavour_profile": "Brown sugar, Floral, Fruity, Stone Fruit",
-        "product_url": "https://onacoffee.com.au/products/filter-single-origin-yirgacheffe-koke-shalaye-g1-ethiopia-washed",
         "status": "ok",
         "error": ""
       },
@@ -778,6 +750,20 @@
         "error": ""
       },
       {
+        "roaster": "Standing Room Coffee",
+        "source_url": "https://standingroomcoffee.com.au/products/sovu-womens-coffee-rwanda-filter-4",
+        "bean_name": "Sovu Women's Coffee, Rwanda, Filter",
+        "roast_profile": "filter",
+        "origin": "Rwanda Province",
+        "price_aud": "27.00",
+        "process": "Washed",
+        "varietal": "Red Bourbon",
+        "flavour_profile": "",
+        "product_url": "https://standingroomcoffee.com.au/products/sovu-womens-coffee-rwanda-filter-4",
+        "status": "ok",
+        "error": ""
+      },
+      {
         "roaster": "Vacation Coffee",
         "source_url": "https://vacationcoffee.com.au/products/kenya-gicherori-ab-embu-filter",
         "bean_name": "KENYA Gicherori AB Embu FILTER",
@@ -902,6 +888,20 @@
         "varietal": "Colombia & Castillo",
         "flavour_profile": "",
         "product_url": "https://marketlane.com.au/collections/espresso-beans/products/small-producers-of-el-bombo",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "roaster": "Market Lane",
+        "source_url": "https://marketlane.com.au/collections/espresso-beans/products/hadeso",
+        "bean_name": "Hadeso",
+        "roast_profile": "espresso",
+        "origin": "Shakisso, Guji, Ethiopia",
+        "price_aud": "28.00",
+        "process": "Washed",
+        "varietal": "Kurume & Wolisho",
+        "flavour_profile": "",
+        "product_url": "https://marketlane.com.au/collections/espresso-beans/products/hadeso",
         "status": "ok",
         "error": ""
       },
@@ -1996,23 +1996,23 @@
         "product_url": "https://www.reubenhills.com.au/products/ethiopia-chelbesa-1",
         "status": "ok",
         "error": ""
+      },
+      {
+        "roaster": "Reuben Hills",
+        "source_url": "https://www.reubenhills.com.au/products/guatemala-finca-el-coyol",
+        "bean_name": "Guatemala, Finca El Coyol",
+        "roast_profile": "espresso",
+        "origin": "Guatemala",
+        "price_aud": "22.00",
+        "process": "Washed",
+        "varietal": "",
+        "flavour_profile": "",
+        "product_url": "https://www.reubenhills.com.au/products/guatemala-finca-el-coyol",
+        "status": "ok",
+        "error": ""
       }
     ],
     "omni": [
-      {
-        "roaster": "Market Lane",
-        "source_url": "https://marketlane.com.au/collections/espresso-beans/products/hadeso",
-        "bean_name": "Hadeso",
-        "roast_profile": "omni",
-        "origin": "Shakisso, Guji, Ethiopia",
-        "price_aud": "28.00",
-        "process": "Washed",
-        "varietal": "Kurume & Wolisho",
-        "flavour_profile": "",
-        "product_url": "https://marketlane.com.au/collections/espresso-beans/products/hadeso",
-        "status": "ok",
-        "error": ""
-      },
       {
         "roaster": "Proud Mary",
         "source_url": "https://www.proudmarycoffee.com.au/products/blend-humbler",
@@ -2099,34 +2099,6 @@
       },
       {
         "roaster": "Proud Mary",
-        "source_url": "https://www.proudmarycoffee.com.au/products/costa-rica-volcan-azul-caturra-natural",
-        "bean_name": "Costa Rica | Volcan Azul | Caturra | Natural",
-        "roast_profile": "omni",
-        "origin": "Costa Rica",
-        "price_aud": "35.00",
-        "process": "Natural",
-        "varietal": "",
-        "flavour_profile": "of Excellence placements, built on healthy soil, resilient varieties and strict picking standards",
-        "product_url": "https://www.proudmarycoffee.com.au/products/costa-rica-volcan-azul-caturra-natural",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "Proud Mary",
-        "source_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maragogipe-natural",
-        "bean_name": "Nicaragua | Buenos Aires | Maragogipe | Natural",
-        "roast_profile": "omni",
-        "origin": "Nicaragua",
-        "price_aud": "35.00",
-        "process": "Natural",
-        "varietal": "",
-        "flavour_profile": "",
-        "product_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maragogipe-natural",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "Proud Mary",
         "source_url": "https://www.proudmarycoffee.com.au/products/brazil-baixadao-yellow-bourbon-natural",
         "bean_name": "Brazil | Baixadao | Yellow Bourbon | Natural",
         "roast_profile": "omni",
@@ -2150,6 +2122,34 @@
         "varietal": "",
         "flavour_profile": "",
         "product_url": "https://www.proudmarycoffee.com.au/products/magic-pudding-limited-edition-blend",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "roaster": "Proud Mary",
+        "source_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maracaturra-natural-2",
+        "bean_name": "Nicaragua | Buenos Aires | Maracaturra | Natural",
+        "roast_profile": "omni",
+        "origin": "Nicaragua",
+        "price_aud": "38.00",
+        "process": "Natural",
+        "varietal": "",
+        "flavour_profile": "of Excellence, recognising",
+        "product_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maracaturra-natural-2",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "roaster": "Proud Mary",
+        "source_url": "https://www.proudmarycoffee.com.au/products/ethiopia-chelbesa-heirloom-natural",
+        "bean_name": "Ethiopia | Chelbesa | Heirloom | Natural",
+        "roast_profile": "omni",
+        "origin": "Ethiopia",
+        "price_aud": "35.00",
+        "process": "Natural",
+        "varietal": "",
+        "flavour_profile": "",
+        "product_url": "https://www.proudmarycoffee.com.au/products/ethiopia-chelbesa-heirloom-natural",
         "status": "ok",
         "error": ""
       },
@@ -2220,6 +2220,34 @@
         "varietal": "Ateng, Bor bor, Timor and Catimor",
         "flavour_profile": "Berry Jelly, Stone Fruits, Mango",
         "product_url": "https://sevenseeds.com.au/products/asman-arianto-2026",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "roaster": "Seven Seeds",
+        "source_url": "https://sevenseeds.com.au/products/asman-arianto-indonesia-natural-2026",
+        "bean_name": "Asman Arianto, Indonesia",
+        "roast_profile": "omni",
+        "origin": "Takengon, Ache, Indonesia",
+        "price_aud": "29.00",
+        "process": "Natural",
+        "varietal": "Ateng, Bor bor, Timor and Catimor",
+        "flavour_profile": "Fruit punch, Strawberry, Zooper Dooper",
+        "product_url": "https://sevenseeds.com.au/products/asman-arianto-indonesia-natural-2026",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "roaster": "Seven Seeds",
+        "source_url": "https://sevenseeds.com.au/products/san-francisco-mexico-2026",
+        "bean_name": "San Francisco, Mexico",
+        "roast_profile": "omni",
+        "origin": "Ozolotepec, Oaxaca, Mexico",
+        "price_aud": "31.00",
+        "process": "Fully Washed",
+        "varietal": "Bourbon, Typica",
+        "flavour_profile": "Cherry, Apricot, Strawberry Soda",
+        "product_url": "https://sevenseeds.com.au/products/san-francisco-mexico-2026",
         "status": "ok",
         "error": ""
       },
@@ -2588,6 +2616,20 @@
         "error": ""
       },
       {
+        "roaster": "Stitch Coffee",
+        "source_url": "https://stitch.coffee/products/ethiopia-biloya-village-26",
+        "bean_name": "ETHIOPIA, BILOYA VILLAGE",
+        "roast_profile": "omni",
+        "origin": "Ethiopia",
+        "price_aud": "30.00",
+        "process": "",
+        "varietal": "",
+        "flavour_profile": "",
+        "product_url": "https://stitch.coffee/products/ethiopia-biloya-village-26",
+        "status": "ok",
+        "error": ""
+      },
+      {
         "roaster": "Criteria Coffee",
         "source_url": "https://criteriacoffee.com/product/ethiopia-gezahegn-regassa-haro-village-yirgacheffe-welisho-washed-espresso/",
         "bean_name": "Ethiopia | Gezahegn-Regassa | Haro-Village – Yirgacheffe | Welisho – Washed",
@@ -2646,7 +2688,7 @@
       {
         "roaster": "Vacation Coffee",
         "source_url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition-1",
-        "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | First Roast: 15 December",
+        "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | Next Roast: 05 January",
         "roast_profile": "omni",
         "origin": "Ethiopia",
         "price_aud": "36.00",
@@ -2660,7 +2702,7 @@
       {
         "roaster": "Vacation Coffee",
         "source_url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition",
-        "bean_name": "ETHIOPIA Danche Anaerobic Washed | SPECIAL EDITION | First Roast: 15 December",
+        "bean_name": "ETHIOPIA Danche Anaerobic Washed | SPECIAL EDITION | Next Roast: 05 January",
         "roast_profile": "omni",
         "origin": "Ethiopia",
         "price_aud": "36.00",
@@ -2898,6 +2940,20 @@
         "error": ""
       },
       {
+        "roaster": "Proud Mary",
+        "source_url": "https://www.proudmarycoffee.com.au/products/panama-finca-momoto-camino-geisha-natural-1",
+        "bean_name": "Panama | Finca Momoto - Camino | Geisha | Natural",
+        "roast_profile": "",
+        "origin": "Panama",
+        "price_aud": "62.00",
+        "process": "Natural",
+        "varietal": "",
+        "flavour_profile": "",
+        "product_url": "https://www.proudmarycoffee.com.au/products/panama-finca-momoto-camino-geisha-natural-1",
+        "status": "ok",
+        "error": ""
+      },
+      {
         "roaster": "ONA Coffee",
         "source_url": "https://onacoffee.com.au/products/crops-cups-board-game",
         "bean_name": "Crops + Cups Board Game",
@@ -3002,7 +3058,7 @@
       "roaster": "Market Lane",
       "source_url": "https://marketlane.com.au/collections/espresso-beans/products/hadeso",
       "bean_name": "Hadeso",
-      "roast_profile": "omni",
+      "roast_profile": "espresso",
       "origin": "Shakisso, Guji, Ethiopia",
       "price_aud": "28.00",
       "process": "Washed",
@@ -3182,34 +3238,6 @@
     },
     {
       "roaster": "Proud Mary",
-      "source_url": "https://www.proudmarycoffee.com.au/products/costa-rica-volcan-azul-caturra-natural",
-      "bean_name": "Costa Rica | Volcan Azul | Caturra | Natural",
-      "roast_profile": "omni",
-      "origin": "Costa Rica",
-      "price_aud": "35.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "of Excellence placements, built on healthy soil, resilient varieties and strict picking standards",
-      "product_url": "https://www.proudmarycoffee.com.au/products/costa-rica-volcan-azul-caturra-natural",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "Proud Mary",
-      "source_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maragogipe-natural",
-      "bean_name": "Nicaragua | Buenos Aires | Maragogipe | Natural",
-      "roast_profile": "omni",
-      "origin": "Nicaragua",
-      "price_aud": "35.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "product_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maragogipe-natural",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "Proud Mary",
       "source_url": "https://www.proudmarycoffee.com.au/products/brazil-baixadao-yellow-bourbon-natural",
       "bean_name": "Brazil | Baixadao | Yellow Bourbon | Natural",
       "roast_profile": "omni",
@@ -3261,6 +3289,48 @@
       "varietal": "Red and Orange Bourbon, Pacamara, SL-28, and Geisha",
       "flavour_profile": "",
       "product_url": "https://www.proudmarycoffee.com.au/products/el-salvador-el-angel-sl-28-natural",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Proud Mary",
+      "source_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maracaturra-natural-2",
+      "bean_name": "Nicaragua | Buenos Aires | Maracaturra | Natural",
+      "roast_profile": "omni",
+      "origin": "Nicaragua",
+      "price_aud": "38.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "of Excellence, recognising",
+      "product_url": "https://www.proudmarycoffee.com.au/products/nicaragua-buenos-aires-maracaturra-natural-2",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Proud Mary",
+      "source_url": "https://www.proudmarycoffee.com.au/products/panama-finca-momoto-camino-geisha-natural-1",
+      "bean_name": "Panama | Finca Momoto - Camino | Geisha | Natural",
+      "roast_profile": "",
+      "origin": "Panama",
+      "price_aud": "62.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "",
+      "product_url": "https://www.proudmarycoffee.com.au/products/panama-finca-momoto-camino-geisha-natural-1",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Proud Mary",
+      "source_url": "https://www.proudmarycoffee.com.au/products/ethiopia-chelbesa-heirloom-natural",
+      "bean_name": "Ethiopia | Chelbesa | Heirloom | Natural",
+      "roast_profile": "omni",
+      "origin": "Ethiopia",
+      "price_aud": "35.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "",
+      "product_url": "https://www.proudmarycoffee.com.au/products/ethiopia-chelbesa-heirloom-natural",
       "status": "ok",
       "error": ""
     },
@@ -3415,6 +3485,34 @@
       "varietal": "",
       "flavour_profile": "",
       "product_url": "https://sevenseeds.com.au/products/strawberry-n-fizz-filter-pack-1",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Seven Seeds",
+      "source_url": "https://sevenseeds.com.au/products/asman-arianto-indonesia-natural-2026",
+      "bean_name": "Asman Arianto, Indonesia",
+      "roast_profile": "omni",
+      "origin": "Takengon, Ache, Indonesia",
+      "price_aud": "29.00",
+      "process": "Natural",
+      "varietal": "Ateng, Bor bor, Timor and Catimor",
+      "flavour_profile": "Fruit punch, Strawberry, Zooper Dooper",
+      "product_url": "https://sevenseeds.com.au/products/asman-arianto-indonesia-natural-2026",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Seven Seeds",
+      "source_url": "https://sevenseeds.com.au/products/san-francisco-mexico-2026",
+      "bean_name": "San Francisco, Mexico",
+      "roast_profile": "omni",
+      "origin": "Ozolotepec, Oaxaca, Mexico",
+      "price_aud": "31.00",
+      "process": "Fully Washed",
+      "varietal": "Bourbon, Typica",
+      "flavour_profile": "Cherry, Apricot, Strawberry Soda",
+      "product_url": "https://sevenseeds.com.au/products/san-francisco-mexico-2026",
       "status": "ok",
       "error": ""
     },
@@ -3756,20 +3854,6 @@
     },
     {
       "roaster": "ONA Coffee",
-      "source_url": "https://onacoffee.com.au/products/paragon-filter",
-      "bean_name": "Paragon Filter Black",
-      "roast_profile": "filter",
-      "origin": "",
-      "price_aud": "179.95",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "product_url": "https://onacoffee.com.au/products/paragon-filter",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "ONA Coffee",
       "source_url": "https://onacoffee.com.au/products/raspberry-candy",
       "bean_name": "Raspberry Candy",
       "roast_profile": "espresso",
@@ -3849,20 +3933,6 @@
       "varietal": "",
       "flavour_profile": "Plum, Red Apple",
       "product_url": "https://onacoffee.com.au/products/espresso-single-origin-bruma-colombia-washed",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "ONA Coffee",
-      "source_url": "https://onacoffee.com.au/products/filter-single-origin-yirgacheffe-koke-shalaye-g1-ethiopia-washed",
-      "bean_name": "Yirgacheffe Koke Shalaye G1, Ethiopia, Washed",
-      "roast_profile": "filter",
-      "origin": "East Africa",
-      "price_aud": "22.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "Brown sugar, Floral, Fruity, Stone Fruit",
-      "product_url": "https://onacoffee.com.au/products/filter-single-origin-yirgacheffe-koke-shalaye-g1-ethiopia-washed",
       "status": "ok",
       "error": ""
     },
@@ -5141,6 +5211,20 @@
       "error": ""
     },
     {
+      "roaster": "Stitch Coffee",
+      "source_url": "https://stitch.coffee/products/ethiopia-biloya-village-26",
+      "bean_name": "ETHIOPIA, BILOYA VILLAGE",
+      "roast_profile": "omni",
+      "origin": "Ethiopia",
+      "price_aud": "30.00",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "product_url": "https://stitch.coffee/products/ethiopia-biloya-village-26",
+      "status": "ok",
+      "error": ""
+    },
+    {
       "roaster": "Criteria Coffee",
       "source_url": "https://criteriacoffee.com/product/colombia-campo-hermoso-pink-bourbon-black-honey-galaxy-hops/",
       "bean_name": "Colombia | Campo Hermoso | Pink Bourbon – Black Honey (Galaxy Hops)",
@@ -5449,6 +5533,20 @@
       "error": ""
     },
     {
+      "roaster": "Standing Room Coffee",
+      "source_url": "https://standingroomcoffee.com.au/products/sovu-womens-coffee-rwanda-filter-4",
+      "bean_name": "Sovu Women's Coffee, Rwanda, Filter",
+      "roast_profile": "filter",
+      "origin": "Rwanda Province",
+      "price_aud": "27.00",
+      "process": "Washed",
+      "varietal": "Red Bourbon",
+      "flavour_profile": "",
+      "product_url": "https://standingroomcoffee.com.au/products/sovu-womens-coffee-rwanda-filter-4",
+      "status": "ok",
+      "error": ""
+    },
+    {
       "roaster": "Vacation Coffee",
       "source_url": "https://vacationcoffee.com.au/products/foreshore",
       "bean_name": "FORESHORE ESPRESSO",
@@ -5520,20 +5618,6 @@
     },
     {
       "roaster": "Vacation Coffee",
-      "source_url": "https://vacationcoffee.com.au/products/peru-senaida-chilcon-filter",
-      "bean_name": "PERU Senaida Chilcon FILTER",
-      "roast_profile": "filter",
-      "origin": "Peru",
-      "price_aud": "22.00",
-      "process": "Washed",
-      "varietal": "Yellow Caturra",
-      "flavour_profile": "",
-      "product_url": "https://vacationcoffee.com.au/products/peru-senaida-chilcon-filter",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "Vacation Coffee",
       "source_url": "https://vacationcoffee.com.au/products/peru-senaida-chilcon-espresso",
       "bean_name": "PERU Senaida Chilcon ESPRESSO",
       "roast_profile": "espresso",
@@ -5543,6 +5627,20 @@
       "varietal": "Yellow Caturra",
       "flavour_profile": "",
       "product_url": "https://vacationcoffee.com.au/products/peru-senaida-chilcon-espresso",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Vacation Coffee",
+      "source_url": "https://vacationcoffee.com.au/products/peru-senaida-chilcon-filter",
+      "bean_name": "PERU Senaida Chilcon FILTER",
+      "roast_profile": "filter",
+      "origin": "Peru",
+      "price_aud": "22.00",
+      "process": "Washed",
+      "varietal": "Yellow Caturra",
+      "flavour_profile": "",
+      "product_url": "https://vacationcoffee.com.au/products/peru-senaida-chilcon-filter",
       "status": "ok",
       "error": ""
     },
@@ -5563,7 +5661,7 @@
     {
       "roaster": "Vacation Coffee",
       "source_url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition-1",
-      "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | First Roast: 15 December",
+      "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | Next Roast: 05 January",
       "roast_profile": "omni",
       "origin": "Ethiopia",
       "price_aud": "36.00",
@@ -5591,7 +5689,7 @@
     {
       "roaster": "Vacation Coffee",
       "source_url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition",
-      "bean_name": "ETHIOPIA Danche Anaerobic Washed | SPECIAL EDITION | First Roast: 15 December",
+      "bean_name": "ETHIOPIA Danche Anaerobic Washed | SPECIAL EDITION | Next Roast: 05 January",
       "roast_profile": "omni",
       "origin": "Ethiopia",
       "price_aud": "36.00",
@@ -5725,6 +5823,20 @@
       "varietal": "",
       "flavour_profile": "",
       "product_url": "https://www.reubenhills.com.au/products/brazil-terra-de-sao-francisco-copy",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Reuben Hills",
+      "source_url": "https://www.reubenhills.com.au/products/guatemala-finca-el-coyol",
+      "bean_name": "Guatemala, Finca El Coyol",
+      "roast_profile": "espresso",
+      "origin": "Guatemala",
+      "price_aud": "22.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "",
+      "product_url": "https://www.reubenhills.com.au/products/guatemala-finca-el-coyol",
       "status": "ok",
       "error": ""
     },
