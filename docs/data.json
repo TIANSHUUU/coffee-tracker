@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20 09:54",
+  "generated_at": "2026-12-20 14:06",
   "stats": {
-    "total": 217,
-    "new": 0,
+    "total": 224,
+    "new": 7,
     "roasters": 18
   },
   "roasters": [
@@ -26,6 +26,90 @@
     "Wood & Co Coffee"
   ],
   "items": [
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Campo Hermoso Pink Bourbon Raspberry Coferment + Mossto Recirculation Espresso",
+      "url": "https://codeblackcoffee.com.au/products/colombia-campo-hermoso-pink-bourbon-raspberry-coferment-mossto-recirculation-espresso-single-origin",
+      "roast_profile": "espresso",
+      "origin": "Colombia",
+      "price_aud": "75.00",
+      "process": "Anaerobic",
+      "varietal": "S",
+      "flavour_profile": "Berries, Citrus, Floral, Malic, Stone Fruit, Strong, Sweet",
+      "is_new": true
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Campo Hermoso Pink Bourbon Raspberry Coferment + Mossto Recirculation Filter",
+      "url": "https://codeblackcoffee.com.au/products/colombia-campo-hermoso-raspberry-coferment-mossto-recirculation-filter-single-origin",
+      "roast_profile": "filter",
+      "origin": "Colombia",
+      "price_aud": "75.00",
+      "process": "Anaerobic",
+      "varietal": "S",
+      "flavour_profile": "Berries, Citrus, Floral, Malic, Stone Fruit, Strong, Sweet",
+      "is_new": true
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Edwin Norena Sudan Rume Black Honey Mossto + Enigma Hops Coferment Filter - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/colombia-edwin-norena-sudan-rume-black-honey-mossto-enigma-hops-coferment-filter-single-origin",
+      "roast_profile": "filter",
+      "origin": "Colombia",
+      "price_aud": "95.00",
+      "process": "Honey",
+      "varietal": "T",
+      "flavour_profile": "Berries, Floral, Malic, Strong, Sweet",
+      "is_new": true
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Eiver Garces Papayo Honey Espresso - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/colombia-eiver-garces-papayo-honey-espresso-single-origin",
+      "roast_profile": "espresso",
+      "origin": "Colombia",
+      "price_aud": "30.00",
+      "process": "Honey",
+      "varietal": "T",
+      "flavour_profile": "Citrus, Malic, Stone Fruit, Sweet",
+      "is_new": true
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Eiver Garces Papayo Honey Filter - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/colombia-eiver-garces-papayo-honey-filter-single-origin",
+      "roast_profile": "filter",
+      "origin": "Colombia",
+      "price_aud": "30.00",
+      "process": "Honey",
+      "varietal": "T",
+      "flavour_profile": "Citrus, Malic, Stone Fruit, Sweet",
+      "is_new": true
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Las Mercedes Chiroso Washed Espresso - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/colombia-las-mercedes-chiroso-washed-espresso-single-origin",
+      "roast_profile": "espresso",
+      "origin": "Colombia",
+      "price_aud": "30.00",
+      "process": "Washed",
+      "varietal": "T",
+      "flavour_profile": "Citrus, Malic, Nutty, Sweet",
+      "is_new": true
+    },
+    {
+      "roaster": "Code Black",
+      "bean_name": "Colombia Las Mercedes Chiroso Washed Filter - Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/colombia-las-mercedes-chiroso-filter-single-origin",
+      "roast_profile": "filter",
+      "origin": "Colombia",
+      "price_aud": "30.00",
+      "process": "Washed",
+      "varietal": "T",
+      "flavour_profile": "Citrus, Malic, Nutty, Sweet",
+      "is_new": true
+    },
     {
       "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
