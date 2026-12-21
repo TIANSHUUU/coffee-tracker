@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21 07:55",
+  "generated_at": "2026-12-21 07:57",
   "stats": {
-    "total": 232,
+    "total": 231,
     "new": 0,
     "roasters": 19
   },
@@ -2147,18 +2147,6 @@
       "origin": "Guatemala",
       "price_aud": "23",
       "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Small Batch",
-      "bean_name": "Arlam Aguirre – Espresso",
-      "url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
-      "roast_profile": "espresso",
-      "origin": "Guatemala",
-      "price_aud": "26",
-      "process": "Washed",
       "varietal": "",
       "flavour_profile": "",
       "is_new": false

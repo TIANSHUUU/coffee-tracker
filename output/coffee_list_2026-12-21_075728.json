@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21_070300",
+  "generated_at": "2026-12-21_075728",
   "summary": {
     "total_rows": 232,
-    "ok_rows": 232,
-    "error_rows": 0
+    "ok_rows": 231,
+    "error_rows": 1
   },
   "grouped": {
     "filter": [
@@ -1845,20 +1845,6 @@
       },
       {
         "roaster": "Small Batch",
-        "source_url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
-        "bean_name": "Arlam Aguirre – Espresso",
-        "roast_profile": "espresso",
-        "origin": "Guatemala",
-        "price_aud": "26",
-        "process": "Washed",
-        "varietal": "",
-        "flavour_profile": "",
-        "product_url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "Small Batch",
         "source_url": "https://www.smallbatch.com.au/shop/espresso/petrona-espresso",
         "bean_name": "Petrona & Jaime – Espresso",
         "roast_profile": "espresso",
@@ -3246,6 +3232,20 @@
         "product_url": "https://onacoffee.com.au/products/nucleus-link-roaster",
         "status": "ok",
         "error": ""
+      },
+      {
+        "roaster": "Small Batch",
+        "source_url": "https://www.smallbatch.com.au/shop/",
+        "bean_name": "",
+        "roast_profile": "",
+        "origin": "",
+        "price_aud": "",
+        "process": "",
+        "varietal": "",
+        "flavour_profile": "",
+        "product_url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
+        "status": "error",
+        "error": "product_page_error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "roaster": "Stitch Coffee",
@@ -5366,17 +5366,17 @@
     },
     {
       "roaster": "Small Batch",
-      "source_url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
-      "bean_name": "Arlam Aguirre – Espresso",
-      "roast_profile": "espresso",
-      "origin": "Guatemala",
-      "price_aud": "26",
-      "process": "Washed",
+      "source_url": "https://www.smallbatch.com.au/shop/",
+      "bean_name": "",
+      "roast_profile": "",
+      "origin": "",
+      "price_aud": "",
+      "process": "",
       "varietal": "",
       "flavour_profile": "",
       "product_url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
-      "status": "ok",
-      "error": ""
+      "status": "error",
+      "error": "product_page_error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "roaster": "Small Batch",
@@ -6513,5 +6513,20 @@
       "error": ""
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "roaster": "Small Batch",
+      "source_url": "https://www.smallbatch.com.au/shop/",
+      "bean_name": "",
+      "roast_profile": "",
+      "origin": "",
+      "price_aud": "",
+      "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "product_url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
+      "status": "error",
+      "error": "product_page_error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+  ]
 }
