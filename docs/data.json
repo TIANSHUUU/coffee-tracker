@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21 03:41",
+  "generated_at": "2026-12-21 03:44",
   "stats": {
     "total": 232,
-    "new": 11,
+    "new": 0,
     "roasters": 19
   },
   "roasters": [
@@ -27,138 +27,6 @@
     "Wood & Co Coffee"
   ],
   "items": [
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Colombia Raquel Lasso — Gesha",
-      "url": "https://www.dukescoffee.com.au/products/raquel-lasso-gesha",
-      "roast_profile": "filter",
-      "origin": "San Pedro de Cartago, Nariño, Colombia",
-      "price_aud": "45.00",
-      "process": "Washed",
-      "varietal": "100% Gesha",
-      "flavour_profile": "Raspberry, Muscat grape, white peach, floral, honey sweetness, delicate jasmine tea",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Dukes Blend",
-      "url": "https://www.dukescoffee.com.au/products/dukes-blend",
-      "roast_profile": "espresso",
-      "origin": "Colombia, Guatemala, Ethiopia & Brazil",
-      "price_aud": "24.00",
-      "process": "Washed, Natural",
-      "varietal": "",
-      "flavour_profile": "red apple, caramel, milk chocolate, cherry",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Ethiopia Desta Ware",
-      "url": "https://www.dukescoffee.com.au/products/ethiopia-desta-ware-anaerobic-natural",
-      "roast_profile": "filter",
-      "origin": "Harowelabu, Guji, Ethiopia",
-      "price_aud": "41.00",
-      "process": "Anaerobic, Natural",
-      "varietal": "74110",
-      "flavour_profile": "tea-like, delicate florals, wild strawberry, yellow peach, sweet plum, hibiscus",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Ethiopia Gogogu",
-      "url": "https://www.dukescoffee.com.au/products/ethiopia-gogogu",
-      "roast_profile": "filter",
-      "origin": "Harowelabu, Guji, Ethiopia",
-      "price_aud": "29.00",
-      "process": "Natural",
-      "varietal": "74110",
-      "flavour_profile": "dried apricot, strawberry",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Ethiopia Ismael Aredo",
-      "url": "https://www.dukescoffee.com.au/products/ethiopia-ismael-aredo",
-      "roast_profile": "espresso",
-      "origin": "Shakiso, Guji, Ethiopia",
-      "price_aud": "28.00",
-      "process": "Washed",
-      "varietal": "Heirloom varieties",
-      "flavour_profile": "Sweet peach, bright citrus, delicate jasmine florals, honeysuckle",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Ethiopia Mitima",
-      "url": "https://www.dukescoffee.com.au/products/ethiopia-mitima",
-      "roast_profile": "espresso",
-      "origin": "Bensa, Sidama, Ethiopia",
-      "price_aud": "29.00",
-      "process": "Natural",
-      "varietal": "74158",
-      "flavour_profile": "red grape, ripe apricot",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Honduras Oscar Alonzo (Natural)",
-      "url": "https://www.dukescoffee.com.au/products/honduras-oscar-alonzo",
-      "roast_profile": "espresso",
-      "origin": "Marcala, La Paz, Honduras",
-      "price_aud": "28.00",
-      "process": "Natural",
-      "varietal": "Parainema",
-      "flavour_profile": "purple grape, blackberry",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Honduras Oscar Alonzo (Washed)",
-      "url": "https://www.dukescoffee.com.au/products/honduras-oscar-alonzo-washed-filter",
-      "roast_profile": "filter",
-      "origin": "Marcala, La Paz, Honduras",
-      "price_aud": "28.00",
-      "process": "Washed",
-      "varietal": "Parainema",
-      "flavour_profile": "blackcurrant, dried fig, bright lime",
-      "is_new": true
-    },
-    {
-      "roaster": "Dukes Coffee",
-      "bean_name": "Market Blend",
-      "url": "https://www.dukescoffee.com.au/products/market-blend",
-      "roast_profile": "espresso",
-      "origin": "Honduras & Colombia",
-      "price_aud": "22.00",
-      "process": "Washed, Natural",
-      "varietal": "",
-      "flavour_profile": "cocoa, sweet plum",
-      "is_new": true
-    },
-    {
-      "roaster": "Proud Mary",
-      "bean_name": "Colombia | Juan Martin | Striped Red Bourbon | Washed",
-      "url": "https://www.proudmarycoffee.com.au/products/colombia-juan-martin-red-striped-bourbon-washed",
-      "roast_profile": "omni",
-      "origin": "Colombia",
-      "price_aud": "38.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": true
-    },
-    {
-      "roaster": "Wood & Co Coffee",
-      "bean_name": "El Aguacatal, El Salvador",
-      "url": "https://woodandcocoffee.com.au/products/el-aguacatal-el-salvador",
-      "roast_profile": "omni",
-      "origin": "La Palma, Chalatenango, El Salvador",
-      "price_aud": "28.00",
-      "process": "Washed",
-      "varietal": "Pacamara, Bourbon, Pacas & Catuaí",
-      "flavour_profile": "",
-      "is_new": true
-    },
     {
       "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
@@ -829,6 +697,114 @@
       "process": "Natural",
       "varietal": "",
       "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Colombia Raquel Lasso — Gesha",
+      "url": "https://www.dukescoffee.com.au/products/raquel-lasso-gesha",
+      "roast_profile": "filter",
+      "origin": "San Pedro de Cartago, Nariño, Colombia",
+      "price_aud": "45.00",
+      "process": "Washed",
+      "varietal": "100% Gesha",
+      "flavour_profile": "Raspberry, Muscat grape, white peach, floral, honey sweetness, delicate jasmine tea",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Dukes Blend",
+      "url": "https://www.dukescoffee.com.au/products/dukes-blend",
+      "roast_profile": "espresso",
+      "origin": "Colombia, Guatemala, Ethiopia & Brazil",
+      "price_aud": "24.00",
+      "process": "Washed, Natural",
+      "varietal": "",
+      "flavour_profile": "red apple, caramel, milk chocolate, cherry",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Ethiopia Desta Ware",
+      "url": "https://www.dukescoffee.com.au/products/ethiopia-desta-ware-anaerobic-natural",
+      "roast_profile": "filter",
+      "origin": "Harowelabu, Guji, Ethiopia",
+      "price_aud": "41.00",
+      "process": "Anaerobic, Natural",
+      "varietal": "74110",
+      "flavour_profile": "tea-like, delicate florals, wild strawberry, yellow peach, sweet plum, hibiscus",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Ethiopia Gogogu",
+      "url": "https://www.dukescoffee.com.au/products/ethiopia-gogogu",
+      "roast_profile": "filter",
+      "origin": "Harowelabu, Guji, Ethiopia",
+      "price_aud": "29.00",
+      "process": "Natural",
+      "varietal": "74110",
+      "flavour_profile": "Rose florals, pomegranate, dried apricot, strawberry, jasmine tea",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Ethiopia Ismael Aredo",
+      "url": "https://www.dukescoffee.com.au/products/ethiopia-ismael-aredo",
+      "roast_profile": "espresso",
+      "origin": "Shakiso, Guji, Ethiopia",
+      "price_aud": "28.00",
+      "process": "Washed",
+      "varietal": "Heirloom varieties",
+      "flavour_profile": "Sweet peach, bright citrus, delicate jasmine florals, honeysuckle",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Ethiopia Mitima",
+      "url": "https://www.dukescoffee.com.au/products/ethiopia-mitima",
+      "roast_profile": "espresso",
+      "origin": "Bensa, Sidama, Ethiopia",
+      "price_aud": "29.00",
+      "process": "Natural",
+      "varietal": "74158",
+      "flavour_profile": "red grape, ripe apricot",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Honduras Oscar Alonzo (Natural)",
+      "url": "https://www.dukescoffee.com.au/products/honduras-oscar-alonzo",
+      "roast_profile": "espresso",
+      "origin": "Marcala, La Paz, Honduras",
+      "price_aud": "28.00",
+      "process": "Natural",
+      "varietal": "Parainema",
+      "flavour_profile": "purple grape, blackberry",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Honduras Oscar Alonzo (Washed)",
+      "url": "https://www.dukescoffee.com.au/products/honduras-oscar-alonzo-washed-filter",
+      "roast_profile": "filter",
+      "origin": "Marcala, La Paz, Honduras",
+      "price_aud": "28.00",
+      "process": "Washed",
+      "varietal": "Parainema",
+      "flavour_profile": "blackcurrant, dried fig, bright lime",
+      "is_new": false
+    },
+    {
+      "roaster": "Dukes Coffee",
+      "bean_name": "Market Blend",
+      "url": "https://www.dukescoffee.com.au/products/market-blend",
+      "roast_profile": "espresso",
+      "origin": "Honduras & Colombia",
+      "price_aud": "22.00",
+      "process": "Washed, Natural",
+      "varietal": "",
+      "flavour_profile": "cocoa, sweet plum, nougat",
       "is_new": false
     },
     {
@@ -1523,6 +1499,18 @@
       "origin": "Brazil",
       "price_aud": "37.00",
       "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Proud Mary",
+      "bean_name": "Colombia | Juan Martin | Striped Red Bourbon | Washed",
+      "url": "https://www.proudmarycoffee.com.au/products/colombia-juan-martin-red-striped-bourbon-washed",
+      "roast_profile": "omni",
+      "origin": "Colombia",
+      "price_aud": "38.00",
+      "process": "Washed",
       "varietal": "",
       "flavour_profile": "",
       "is_new": false
@@ -2748,6 +2736,18 @@
       "price_aud": "28.00",
       "process": "",
       "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Wood & Co Coffee",
+      "bean_name": "El Aguacatal, El Salvador",
+      "url": "https://woodandcocoffee.com.au/products/el-aguacatal-el-salvador",
+      "roast_profile": "omni",
+      "origin": "La Palma, Chalatenango, El Salvador",
+      "price_aud": "28.00",
+      "process": "Washed",
+      "varietal": "Pacamara, Bourbon, Pacas & Catuaí",
       "flavour_profile": "",
       "is_new": false
     },
