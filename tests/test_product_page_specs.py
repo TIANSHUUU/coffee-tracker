@@ -126,6 +126,9 @@ class TestFlavourItemsFromProse(unittest.TestCase):
             "purple grape, blackberry",
         "Sweet and vibrant, with blackcurrant, dried fig and a bright lime finish.":
             "blackcurrant, dried fig, bright lime",
+        "Rose florals lead to pomegranate and dried apricot, with a hint of strawberry. Subtle jasmine tea notes emerge as the coffee cools.":
+            "Rose florals, pomegranate, dried apricot, strawberry, jasmine tea",
+        "Rich and bold with notes of cocoa, sweet plum and nougat.": "cocoa, sweet plum, nougat",
         "Smooth, clean and well balanced.": "",
     }
 

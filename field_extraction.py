@@ -202,10 +202,11 @@ _PROSE_FLAVOUR = re.compile(
         "apple", "pear", "hibiscus", "honeysuckle", "honeydew", "honeycomb", "lychee",
         "papaya", "guava", "pomegranate", "mandarin", "tangerine", "tangelo", "date",
         "prune", "cola", "rhubarb", "lavender", "violet", "elderflower", "pecan", "walnut",
-        "macadamia", "praline", "butterscotch", "cinnamon", "maple", "rum", "wine",
+        "macadamia", "praline", "nougat", "butterscotch", "cinnamon", "maple", "rum", "wine",
     }), key=len, reverse=True)) + r")(?:s|y|es)?)\b", re.I)
 _PROSE_SPLIT = re.compile(
-    r"[.,;:]|\s(?:and|with|of|&)\s|\b(?:and|with|of|finishing|followed by)\b", re.I)
+    r"[.,;:]|\s(?:and|with|of|&)\s|\b(?:and|with|of|finishing|followed by|lead(?:s|ing)? (?:in)?to|"
+    r"notes?|emerg\w+)\b", re.I)
 
 
 def flavour_items_from_prose(text: str) -> str:
