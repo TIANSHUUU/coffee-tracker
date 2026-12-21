@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21 07:57",
+  "generated_at": "2026-12-21 08:02",
   "stats": {
-    "total": 231,
-    "new": 0,
-    "roasters": 19
+    "total": 227,
+    "new": 1,
+    "roasters": 18
   },
   "roasters": [
     "Code Black",
@@ -20,13 +20,24 @@
     "Rumble Coffee Roasters",
     "Seven Seeds",
     "Small Batch",
-    "Standing Room Coffee",
     "Stitch Coffee",
     "Vacation Coffee",
     "Wide Open Road",
     "Wood & Co Coffee"
   ],
   "items": [
+    {
+      "roaster": "Small Batch",
+      "bean_name": "Arlam Aguirre – Espresso",
+      "url": "https://www.smallbatch.com.au/shop/espresso/victor-pink-borbon-espresso",
+      "roast_profile": "espresso",
+      "origin": "Guatemala",
+      "price_aud": "26",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
     {
       "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
@@ -2232,66 +2243,6 @@
       "price_aud": "21",
       "process": "",
       "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Standing Room Coffee",
-      "bean_name": "La Soledad, Guatemala, Espresso",
-      "url": "https://standingroomcoffee.com.au/products/la-soledad-guatemala-espresso-4",
-      "roast_profile": "espresso",
-      "origin": "Guatemala Department",
-      "price_aud": "27.00",
-      "process": "Washed",
-      "varietal": "Bourbon, Caturra",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Standing Room Coffee",
-      "bean_name": "Las Lajas Estate, Costa Rica, Espresso",
-      "url": "https://standingroomcoffee.com.au/products/las-lajas-costa-rica-espresso-1",
-      "roast_profile": "espresso",
-      "origin": "Costa Rica",
-      "price_aud": "25.00",
-      "process": "Honey",
-      "varietal": "Common Costa Rican Varieties",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Standing Room Coffee",
-      "bean_name": "Sao Judas Tadeu, Brazil, Espresso",
-      "url": "https://standingroomcoffee.com.au/products/airuma-brazil-espresso-copy-2",
-      "roast_profile": "espresso",
-      "origin": "Brazil State",
-      "price_aud": "26.00",
-      "process": "Pulped Natural",
-      "varietal": "Catuaí",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Standing Room Coffee",
-      "bean_name": "Seasonal Blend, Espresso",
-      "url": "https://standingroomcoffee.com.au/products/seasonal-blend",
-      "roast_profile": "espresso",
-      "origin": "Brazil, Colombia",
-      "price_aud": "22.00",
-      "process": "Washed, Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Standing Room Coffee",
-      "bean_name": "Sovu Women's Coffee, Rwanda, Filter",
-      "url": "https://standingroomcoffee.com.au/products/sovu-womens-coffee-rwanda-filter-4",
-      "roast_profile": "filter",
-      "origin": "Rwanda Province",
-      "price_aud": "27.00",
-      "process": "Washed",
-      "varietal": "Red Bourbon",
       "flavour_profile": "",
       "is_new": false
     },
