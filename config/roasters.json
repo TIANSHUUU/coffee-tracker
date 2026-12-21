@@ -82,5 +82,11 @@
     "product_types": [
       "Coffee Beans and Ground"
     ]
+  },
+  {
+    "name": "Dukes Coffee",
+    "url": "https://www.dukescoffee.com.au/collections/coffee",
+    "grind_variants": true,
+    "product_page_specs": true
   }
 ]

@@ -4,6 +4,7 @@ import csv
 import json
 import re
 import sys
+import time
 from dataclasses import dataclass, asdict
 from datetime import datetime
 from html import unescape
@@ -18,6 +19,7 @@ from openpyxl.styles import PatternFill
 
 from field_extraction import (
     extract_structured, normalize_process, clean_varietal, clean_origin, clean_flavour,
+    flavour_items_from_prose,
 )
 
 
@@ -73,6 +75,9 @@ PROCESS_KEYWORDS = [
 EXCLUDED_PRODUCT_KEYWORDS = [
     "drip bag",
     "drip bags",
+    "steep bag",
+    "steep bags",
+    "chai",
     "bundle",
     "bundles",
     "subscription",
@@ -286,6 +291,57 @@ def _component_country(component: str) -> str:
     return component.split(",")[-1].strip()
 
 
+PAGE_DELAY_SECONDS = 1.5
+# Per run, not per store: Shopify throttles the client IP across all its stores, so once
+# waiting hasn't helped, waiting again for every other store only stalls the run.
+MAX_PAGE_WAITS = 2
+_page_waits = 0
+# product_url -> last snapshot's row; stands in for a product page we couldn't read this run.
+_previous_specs: Dict[str, dict] = {}
+
+
+def _fetch_product_page(session: requests.Session, product_url: str) -> str:
+    """HTML of a product page, paced, honouring 429 Retry-After within a per-run budget."""
+    global _page_waits
+    time.sleep(PAGE_DELAY_SECONDS)
+    while True:
+        try:
+            resp = session.get(product_url, timeout=TIMEOUT_SECONDS)
+        except Exception as exc:
+            print(f"WARNING: no page specs for {product_url}: {exc}", file=sys.stderr)
+            return ""
+        if resp.status_code == 200:
+            return resp.text
+        if resp.status_code != 429 or _page_waits >= MAX_PAGE_WAITS:
+            print(f"WARNING: no page specs for {product_url}: HTTP {resp.status_code}", file=sys.stderr)
+            return ""
+        _page_waits += 1
+        retry_after = str(resp.headers.get("Retry-After") or "")
+        time.sleep(min(int(retry_after), 60) if retry_after.isdigit() else 30)
+
+
+def _label_value_rows(soup: BeautifulSoup) -> List[str]:
+    """Specs laid out as label/value element pairs rather than "<strong>Label:</strong> value".
+
+    Dukes: <span class="...-label">Origin</span><span class="...-value">...</span> and <dt>/<dd>.
+    Only the fields we use, first occurrence each (the page repeats its spec table).
+    """
+    rows: Dict[str, str] = {}
+    for cell in soup.select("dt, span[class*='-label']"):
+        label = clean_text(cell.get_text(" ")).strip().rstrip(":").title()
+        if label not in ("Origin", "Notes", "Process", "Processing", "Variety", "Varietal") or label in rows:
+            continue
+        value_cell = cell.find_next_sibling()
+        if not value_cell or not (value_cell.name == "dd" or "-value" in " ".join(value_cell.get("class") or [])):
+            continue
+        value = clean_text(value_cell.get_text(" "))
+        if label == "Notes" and not _is_plain_note_list(value.rstrip(".")):
+            value = flavour_items_from_prose(value)
+        if value:
+            rows[label] = value.rstrip(".")
+    return [f"{label}: {value}." for label, value in rows.items()]
+
+
 def fetch_product_page_specs(session: requests.Session, product_url: str) -> str:
     """Spec text that a store renders on the product page but not in products.json.
 
@@ -293,15 +349,13 @@ def fetch_product_page_specs(session: requests.Session, product_url: str) -> str
     <strong>Label:</strong> (Mecca's "Country/Region:", "Coffee Varietal:", "Coffee Process:"),
     plus the `.product--text` subtitle as tasting notes — Mecca puts the cup notes there
     after a bold category name ("<strong>Vibrant & Fruity</strong><br/>Honeydew & Green Grape").
+    Also label/value pairs, see _label_value_rows() (Dukes).
     """
-    try:
-        resp = session.get(product_url, timeout=TIMEOUT_SECONDS)
-        if resp.status_code != 200:
-            return ""
-    except Exception:
+    html = _fetch_product_page(session, product_url)
+    if not html:
         return ""
-    soup = BeautifulSoup(resp.text, "html.parser")
-    parts: List[str] = []
+    soup = BeautifulSoup(html, "html.parser")
+    parts: List[str] = _label_value_rows(soup)
     subtitle = soup.select_one(".product--text")
     if subtitle:
         for strong in subtitle.find_all("strong"):
@@ -777,15 +831,21 @@ def scrape_shopify_collection_json(
 
         # Structured extraction (namespaced tags + body Label:value) first;
         # existing heuristics remain as the fallback for each field.
+        previous: dict = {}
         if product_page_specs:
             # Labelled specs first so they win over any label-like phrase in the prose.
             specs = fetch_product_page_specs(session, product_url)
             text_blob = f"{specs} {text_blob}" if specs else text_blob
+            previous = {} if specs else _previous_specs.get(product_url, {})
         sx = extract_structured(raw_tags, text_blob, rules=field_rules)
         origin   = clean_origin(sx["origin"] or origin_from_title(title) or parse_origin(combined))
         process  = sx["process"]  or normalize_process(parse_process(combined, title=title, product_url=product_url))
         varietal = sx["varietal"] or clean_varietal(parse_varietal(combined))
         flavour  = clean_flavour(sx["flavour"] or parse_flavour_profile(combined))
+        origin   = previous.get("origin") or origin
+        process  = previous.get("process") or process
+        varietal = previous.get("varietal") or varietal
+        flavour  = previous.get("flavour_profile") or flavour
         # Title is the highest-confidence signal — check it first.
         # Variant titles often reflect grind options (Espresso / Pourover / Plunger) rather
         # than distinct roast profiles, so only fall back to variant-based detection when
@@ -796,9 +856,10 @@ def scrape_shopify_collection_json(
         elif grind_variants:
             # Store's variants are grind sizes ("Grind for Espresso" / "Grind for Filter")
             # offered on every bean, so they say nothing about the roast. Use the store's own
-            # classification instead: product_type + bare "Espresso"/"Filter (Coffee)" tags.
+            # classification instead: product_type + bare "Espresso"/"Filter (Coffee)" tags
+            # (Reuben Hills) or "category-espresso-roast"/"category-filter-roast" (Dukes).
             type_signals = [str(product.get("product_type") or "")] + [
-                t for t in raw_tags if re.fullmatch(r"\s*(espresso|filter)(\s+coffee)?\s*", t, re.IGNORECASE)
+                t for t in raw_tags if re.fullmatch(r"\s*(espresso|filter)(\s+coffee)?\s*|category-(espresso|filter)-roast", t, re.IGNORECASE)
             ]
             roast_profile_label = (
                 parse_roast_profile(" ".join(type_signals))
@@ -1680,6 +1741,17 @@ def previous_item_identities(output_dir: Path) -> set:
     return identities
 
 
+def load_previous_specs(output_dir: Path) -> Dict[str, dict]:
+    candidates = sorted(output_dir.glob("coffee_list_*.json"), key=lambda p: p.name, reverse=True)
+    if not candidates:
+        return {}
+    try:
+        payload = json.loads(candidates[0].read_text(encoding="utf-8"))
+        return {r["product_url"]: r for r in payload["items"] if r.get("status") == "ok" and r.get("product_url")}
+    except Exception:
+        return {}
+
+
 def write_csv(path: Path, items: List[CoffeeItem]) -> None:
     def buy_link(url: str, label: str) -> str:
         u = clean_text(url)
@@ -1834,6 +1906,7 @@ def main() -> int:
     session = session_with_headers()
     all_items: List[CoffeeItem] = []
     previous_ids = previous_item_identities(output_dir)
+    _previous_specs.update(load_previous_specs(output_dir))
 
     for roaster in roasters:
         all_items.extend(scrape_one_roaster(session, roaster))

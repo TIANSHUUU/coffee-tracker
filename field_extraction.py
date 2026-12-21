@@ -194,6 +194,38 @@ def clean_flavour(s: str) -> str:
     return s
 
 
+# Notes written as sentences ("Layers of wild strawberry, yellow peach and sweet plum,
+# finishing with a subtle hint of hibiscus"). Hints beyond _FLAVOUR_HINTS are kept separate
+# so other stores' guard is unaffected.
+_PROSE_FLAVOUR = re.compile(
+    r"\b(?:\w*berr(?:y|ies)|(?:" + "|".join(sorted(map(re.escape, _FLAVOUR_HINTS | {
+        "apple", "pear", "hibiscus", "honeysuckle", "honeydew", "honeycomb", "lychee",
+        "papaya", "guava", "pomegranate", "mandarin", "tangerine", "tangelo", "date",
+        "prune", "cola", "rhubarb", "lavender", "violet", "elderflower", "pecan", "walnut",
+        "macadamia", "praline", "butterscotch", "cinnamon", "maple", "rum", "wine",
+    }), key=len, reverse=True)) + r")(?:s|y|es)?)\b", re.I)
+_PROSE_SPLIT = re.compile(
+    r"[.,;:]|\s(?:and|with|of|&)\s|\b(?:and|with|of|finishing|followed by)\b", re.I)
+
+
+def flavour_items_from_prose(text: str) -> str:
+    """Pull just the named flavours out of a tasting sentence, in the store's own words."""
+    items, words = [], 0
+    for part in _PROSE_SPLIT.split(text or ""):
+        item = re.sub(r"^\s*(?:(?:an?|the|subtle|vibrant)\s+)+", "", part, flags=re.I)
+        item = re.sub(r"\s+(?:finish|aftertaste|coffee|espresso|notes?)\s*$", "", item, flags=re.I).strip()
+        n = len(item.split())
+        if not 1 <= n <= 4 or not _PROSE_FLAVOUR.search(item):
+            continue
+        if item.lower() in (i.lower() for i in items):
+            continue
+        if words + n > 16:                             # clean_flavour's upper limit
+            break
+        items.append(item)
+        words += n
+    return ", ".join(items)
+
+
 # ── body Label: value ────────────────────────────────────────────────────────
 # (label regex, field-or-None). None = boundary only (stops a previous value).
 _BODY_LABELS = [

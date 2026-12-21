@@ -3,6 +3,12 @@
 A human-readable record of notable changes. Newest first.
 (For machine context across AI sessions, see the project memory — separate from the repo.)
 
+## 2026-12 — Dukes Coffee
+
+- Added **Dukes Coffee** (`/collections/coffee`) — 19 roasters. Steep bags, chai, drinking chocolate and decaf are filtered (`steep bag(s)` and `chai` are new exclusion keywords). Roast comes from their `category-espresso-roast` / `category-filter-roast` tags.
+- `product_page_specs` also reads label/value rows (`Origin`, `Notes`, `Process`, `Variety`); tasting notes written as sentences are reduced to the named flavours, in the store's own words.
+- Shopify throttles product pages per client IP (HTTP 429, across stores). Page fetches are now paced, honour `Retry-After` at most twice per run, and fall back to the previous snapshot's specs instead of silently blanking fields.
+
 ## 2026-11 — Wood & Co Coffee
 
 - Added **Wood & Co Coffee** — 18 roasters. Scrapes `/collections/store` because `/collections/all-coffee` omits the single origins; new `product_types` allowlist keeps only `Coffee Beans and Ground`, so gear/merch can't slip through on a keyword miss. Subscriptions, the sampler pack and decaf are excluded. Their pages are prose-only, so flavour/varietal are mostly empty (not fabricated).
