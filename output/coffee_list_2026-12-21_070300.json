@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21_034112",
+  "generated_at": "2026-12-21_070300",
   "summary": {
     "total_rows": 232,
     "ok_rows": 232,
@@ -940,7 +940,7 @@
         "price_aud": "29.00",
         "process": "Natural",
         "varietal": "74110",
-        "flavour_profile": "dried apricot, strawberry",
+        "flavour_profile": "Rose florals, pomegranate, dried apricot, strawberry, jasmine tea",
         "product_url": "https://www.dukescoffee.com.au/products/ethiopia-gogogu",
         "status": "ok",
         "error": ""
@@ -2174,7 +2174,7 @@
         "price_aud": "22.00",
         "process": "Washed, Natural",
         "varietal": "",
-        "flavour_profile": "cocoa, sweet plum",
+        "flavour_profile": "cocoa, sweet plum, nougat",
         "product_url": "https://www.dukescoffee.com.au/products/market-blend",
         "status": "ok",
         "error": ""
@@ -6423,7 +6423,7 @@
       "price_aud": "22.00",
       "process": "Washed, Natural",
       "varietal": "",
-      "flavour_profile": "cocoa, sweet plum",
+      "flavour_profile": "cocoa, sweet plum, nougat",
       "product_url": "https://www.dukescoffee.com.au/products/market-blend",
       "status": "ok",
       "error": ""
@@ -6437,7 +6437,7 @@
       "price_aud": "29.00",
       "process": "Natural",
       "varietal": "74110",
-      "flavour_profile": "dried apricot, strawberry",
+      "flavour_profile": "Rose florals, pomegranate, dried apricot, strawberry, jasmine tea",
       "product_url": "https://www.dukescoffee.com.au/products/ethiopia-gogogu",
       "status": "ok",
       "error": ""
