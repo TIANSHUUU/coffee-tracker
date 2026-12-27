@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26 00:05",
+  "generated_at": "2026-12-27 14:02",
   "stats": {
-    "total": 222,
-    "new": 1,
+    "total": 221,
+    "new": 0,
     "roasters": 19
   },
   "roasters": [
@@ -27,18 +27,6 @@
     "Wood & Co Coffee"
   ],
   "items": [
-    {
-      "roaster": "ONA Coffee",
-      "bean_name": "Bridazul Lot 802, Nicaragua, Supernatural",
-      "url": "https://onacoffee.com.au/products/filter-single-origin-el-avion-nicaragua-cm-natural-indigo",
-      "roast_profile": "filter",
-      "origin": "Central America",
-      "price_aud": "22.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "Chocolate, Purple fruit, Winey",
-      "is_new": true
-    },
     {
       "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
@@ -1057,6 +1045,18 @@
       "process": "",
       "varietal": "",
       "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "ONA Coffee",
+      "bean_name": "Bridazul Lot 802, Nicaragua, Supernatural",
+      "url": "https://onacoffee.com.au/products/filter-single-origin-el-avion-nicaragua-cm-natural-indigo",
+      "roast_profile": "filter",
+      "origin": "Central America",
+      "price_aud": "22.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "Chocolate, Purple fruit, Winey",
       "is_new": false
     },
     {
@@ -2209,18 +2209,6 @@
       "process": "Honey",
       "varietal": "",
       "flavour_profile": "excellence, Deyanira replants and refines her varieties to bring out each coffee",
-      "is_new": false
-    },
-    {
-      "roaster": "Stitch Coffee",
-      "bean_name": "COLOMBIA, SANTA MONICA (PARAINEMA)",
-      "url": "https://stitch.coffee/products/colombia-santa-monica-parainema-26",
-      "roast_profile": "omni",
-      "origin": "Colombia",
-      "price_aud": "32.80",
-      "process": "Anaerobic, Natural",
-      "varietal": "",
-      "flavour_profile": "",
       "is_new": false
     },
     {
