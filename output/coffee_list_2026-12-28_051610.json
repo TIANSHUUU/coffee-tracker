@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26_000555",
+  "generated_at": "2026-12-28_051610",
   "summary": {
-    "total_rows": 222,
-    "ok_rows": 222,
+    "total_rows": 221,
+    "ok_rows": 221,
     "error_rows": 0
   },
   "grouped": {
@@ -2715,20 +2715,6 @@
       },
       {
         "roaster": "Stitch Coffee",
-        "source_url": "https://stitch.coffee/products/colombia-santa-monica-parainema-26",
-        "bean_name": "COLOMBIA, SANTA MONICA (PARAINEMA)",
-        "roast_profile": "omni",
-        "origin": "Colombia",
-        "price_aud": "32.80",
-        "process": "Anaerobic, Natural",
-        "varietal": "",
-        "flavour_profile": "",
-        "product_url": "https://stitch.coffee/products/colombia-santa-monica-parainema-26",
-        "status": "ok",
-        "error": ""
-      },
-      {
-        "roaster": "Stitch Coffee",
         "source_url": "https://stitch.coffee/products/guatemala-el-rancho-26",
         "bean_name": "GUATEMALA, EL RANCHO",
         "roast_profile": "omni",
@@ -5282,20 +5268,6 @@
     },
     {
       "roaster": "Stitch Coffee",
-      "source_url": "https://stitch.coffee/products/colombia-santa-monica-parainema-26",
-      "bean_name": "COLOMBIA, SANTA MONICA (PARAINEMA)",
-      "roast_profile": "omni",
-      "origin": "Colombia",
-      "price_aud": "32.80",
-      "process": "Anaerobic, Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "product_url": "https://stitch.coffee/products/colombia-santa-monica-parainema-26",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "Stitch Coffee",
       "source_url": "https://stitch.coffee/products/guatemala-el-rancho-26",
       "bean_name": "GUATEMALA, EL RANCHO",
       "roast_profile": "omni",
@@ -5758,20 +5730,6 @@
     },
     {
       "roaster": "Vacation Coffee",
-      "source_url": "https://vacationcoffee.com.au/products/kenya-gicherori-ab-embu-espresso",
-      "bean_name": "KENYA Gicherori AB Embu ESPRESSO",
-      "roast_profile": "espresso",
-      "origin": "Kenya",
-      "price_aud": "24.00",
-      "process": "Washed",
-      "varietal": "Batian, SL28, SL34, Ruiru 11",
-      "flavour_profile": "",
-      "product_url": "https://vacationcoffee.com.au/products/kenya-gicherori-ab-embu-espresso",
-      "status": "ok",
-      "error": ""
-    },
-    {
-      "roaster": "Vacation Coffee",
       "source_url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition-1",
       "bean_name": "ETHIOPIA Danche Anaerobic Natural | SPECIAL EDITION | Next Roast: 05 January",
       "roast_profile": "omni",
@@ -5781,6 +5739,20 @@
       "varietal": "Heirloom, Kurume, Wolisho",
       "flavour_profile": "",
       "product_url": "https://vacationcoffee.com.au/products/ethiopia-danche-anaerobic-natural-special-edition-1",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "roaster": "Vacation Coffee",
+      "source_url": "https://vacationcoffee.com.au/products/kenya-gicherori-ab-embu-espresso",
+      "bean_name": "KENYA Gicherori AB Embu ESPRESSO",
+      "roast_profile": "espresso",
+      "origin": "Kenya",
+      "price_aud": "24.00",
+      "process": "Washed",
+      "varietal": "Batian, SL28, SL34, Ruiru 11",
+      "flavour_profile": "",
+      "product_url": "https://vacationcoffee.com.au/products/kenya-gicherori-ab-embu-espresso",
       "status": "ok",
       "error": ""
     },
