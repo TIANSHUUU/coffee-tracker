@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28 07:55",
+  "generated_at": "2026-12-30 01:49",
   "stats": {
-    "total": 221,
-    "new": 0,
+    "total": 216,
+    "new": 3,
     "roasters": 19
   },
   "roasters": [
@@ -29,6 +29,42 @@
   "items": [
     {
       "roaster": "Code Black",
+      "bean_name": "Panama Janson Lot 75 Gesha Filter - Rare Single Origin",
+      "url": "https://codeblackcoffee.com.au/products/panama-janson-lot-75-gesha-filter-rare-single-origin",
+      "roast_profile": "filter",
+      "origin": "Panama",
+      "price_aud": "89.00",
+      "process": "Natural",
+      "varietal": "S",
+      "flavour_profile": "Citrus, Floral, Sweet",
+      "is_new": true
+    },
+    {
+      "roaster": "Proud Mary",
+      "bean_name": "Rwanda | Mutovu | Red Bourbon | Natural",
+      "url": "https://www.proudmarycoffee.com.au/products/rwanda-mutovu-red-bourbon-natural",
+      "roast_profile": "omni",
+      "origin": "Rwanda",
+      "price_aud": "35.00",
+      "process": "Natural",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Stitch Coffee",
+      "bean_name": "COLOMBIA, FINCA BUENA VISTA",
+      "url": "https://stitch.coffee/products/colombia-finca-buena-vista-26",
+      "roast_profile": "omni",
+      "origin": "Colombia",
+      "price_aud": "38.00",
+      "process": "Washed",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": true
+    },
+    {
+      "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
       "url": "https://codeblackcoffee.com.au/products/3056-espresso-blend-coffee",
       "roast_profile": "espresso",
@@ -37,18 +73,6 @@
       "process": "Washed, Natural",
       "varietal": "",
       "flavour_profile": "Chocolate, Citrus, Nutty, Strong, Sweet",
-      "is_new": false
-    },
-    {
-      "roaster": "Code Black",
-      "bean_name": "All I Want - Limited Release Blend",
-      "url": "https://codeblackcoffee.com.au/products/all-i-want-limited-release-espresso-blend",
-      "roast_profile": "omni",
-      "origin": "Costa Rica",
-      "price_aud": "26.00",
-      "process": "Natural",
-      "varietal": "COLOMBIA / CATUAI",
-      "flavour_profile": "Berries, Chocolate, Sweet",
       "is_new": false
     },
     {
@@ -317,18 +341,6 @@
     },
     {
       "roaster": "Code Black",
-      "bean_name": "Ethiopia Adanech Gemede Natural Filter - Single Origin",
-      "url": "https://codeblackcoffee.com.au/products/ethiopia-adanech-gemede-natural-filter-single-origin",
-      "roast_profile": "filter",
-      "origin": "Ethiopia",
-      "price_aud": "27.50",
-      "process": "Natural",
-      "varietal": "T",
-      "flavour_profile": "Berries, Citrus, Sweet",
-      "is_new": false
-    },
-    {
-      "roaster": "Code Black",
       "bean_name": "Ethiopia Deri Nigi Premium Natural Espresso - Single Origin",
       "url": "https://codeblackcoffee.com.au/products/ethiopia-deri-nigi-premium-natural-espresso-single-origin",
       "roast_profile": "espresso",
@@ -380,18 +392,6 @@
       "bean_name": "Ethiopia Rumudamo Natural Espresso - Single Origin",
       "url": "https://codeblackcoffee.com.au/products/ethiopia-rumudamo-natural-espresso-single-origin",
       "roast_profile": "espresso",
-      "origin": "Ethiopia",
-      "price_aud": "30.00",
-      "process": "Natural",
-      "varietal": "T",
-      "flavour_profile": "Berries, Chocolate, Citrus, Nutty, Sweet",
-      "is_new": false
-    },
-    {
-      "roaster": "Code Black",
-      "bean_name": "Ethiopia Rumudamo Natural Filter - Single Origin",
-      "url": "https://codeblackcoffee.com.au/products/ethiopia-rumudamo-natural-filter-single-origin",
-      "roast_profile": "filter",
       "origin": "Ethiopia",
       "price_aud": "30.00",
       "process": "Natural",
@@ -773,18 +773,6 @@
     },
     {
       "roaster": "Field Work Coffee",
-      "bean_name": "Bunyangabu",
-      "url": "https://fieldworkcoffee.com.au/products/bunyangabu",
-      "roast_profile": "filter",
-      "origin": "Bunyangabu in Western Uganda, near the Congolese border",
-      "price_aud": "23.00",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Field Work Coffee",
       "bean_name": "Fresh Cuts",
       "url": "https://fieldworkcoffee.com.au/products/fresh-cuts",
       "roast_profile": "filter",
@@ -865,18 +853,6 @@
       "process": "Washed",
       "varietal": "",
       "flavour_profile": "mandarin, citrus, yellow grapefruit and orange zest",
-      "is_new": false
-    },
-    {
-      "roaster": "Market Lane",
-      "bean_name": "El Calagual",
-      "url": "https://marketlane.com.au/collections/filter-beans/products/el-calagual",
-      "roast_profile": "filter",
-      "origin": "Santa Rosa, Guatemala",
-      "price_aud": "36.00",
-      "process": "Natural",
-      "varietal": "Pache",
-      "flavour_profile": "",
       "is_new": false
     },
     {
@@ -1469,18 +1445,6 @@
     },
     {
       "roaster": "Proud Mary",
-      "bean_name": "Guatemala | La Bolsa | Pacamara | Natural",
-      "url": "https://www.proudmarycoffee.com.au/products/guatemala-la-bolsa-pacamara-natural-2",
-      "roast_profile": "omni",
-      "origin": "Guatemala",
-      "price_aud": "38.00",
-      "process": "Natural",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Proud Mary",
       "bean_name": "Honduras | Nahun Fernandez | Pacas | Washed",
       "url": "https://www.proudmarycoffee.com.au/products/honduras-nahun-fernandez-pacas-washed",
       "roast_profile": "omni",
@@ -1925,18 +1889,6 @@
     },
     {
       "roaster": "Seven Seeds",
-      "bean_name": "Fruit Punch Filter Pack",
-      "url": "https://sevenseeds.com.au/products/fruit-punch-filter-pack-1",
-      "roast_profile": "filter",
-      "origin": "",
-      "price_aud": "27.00",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": false
-    },
-    {
-      "roaster": "Seven Seeds",
       "bean_name": "Golden Gate Espresso Blend",
       "url": "https://sevenseeds.com.au/products/golden-gate-blend",
       "roast_profile": "espresso",
@@ -2269,18 +2221,6 @@
       "process": "Washed",
       "varietal": "",
       "flavour_profile": "stone fruit, citrus, and pecan",
-      "is_new": false
-    },
-    {
-      "roaster": "Stitch Coffee",
-      "bean_name": "HONDURAS, EL CEDRAL",
-      "url": "https://stitch.coffee/products/honduras-el-cedral-26",
-      "roast_profile": "omni",
-      "origin": "Honduras",
-      "price_aud": "29.60",
-      "process": "",
-      "varietal": "",
-      "flavour_profile": "",
       "is_new": false
     },
     {
