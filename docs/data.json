@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31 09:01",
+  "generated_at": "2027-01-02 07:53",
   "stats": {
     "total": 213,
-    "new": 3,
+    "new": 0,
     "roasters": 19
   },
   "roasters": [
@@ -27,42 +27,6 @@
     "Wood & Co Coffee"
   ],
   "items": [
-    {
-      "roaster": "Market Lane",
-      "bean_name": "La Unión",
-      "url": "https://marketlane.com.au/collections/filter-beans/products/la-union",
-      "roast_profile": "filter",
-      "origin": "Huehuetenango, Guatemala",
-      "price_aud": "36.00",
-      "process": "Washed",
-      "varietal": "Pacamara",
-      "flavour_profile": "",
-      "is_new": true
-    },
-    {
-      "roaster": "Market Lane",
-      "bean_name": "Nkara Women's Coffee",
-      "url": "https://marketlane.com.au/collections/espresso-beans/products/nkara",
-      "roast_profile": "espresso",
-      "origin": "Northern Province, Rwanda",
-      "price_aud": "24.00",
-      "process": "Washed",
-      "varietal": "Red Bourbon",
-      "flavour_profile": "",
-      "is_new": true
-    },
-    {
-      "roaster": "Reuben Hills",
-      "bean_name": "Colombia, El Progreso",
-      "url": "https://www.reubenhills.com.au/products/colombia-el-progreso-1",
-      "roast_profile": "filter",
-      "origin": "Colombia",
-      "price_aud": "25.50",
-      "process": "Washed",
-      "varietal": "",
-      "flavour_profile": "",
-      "is_new": true
-    },
     {
       "roaster": "Code Black",
       "bean_name": "3056 Espresso Blend",
@@ -881,6 +845,18 @@
     },
     {
       "roaster": "Market Lane",
+      "bean_name": "La Unión",
+      "url": "https://marketlane.com.au/collections/filter-beans/products/la-union",
+      "roast_profile": "filter",
+      "origin": "Huehuetenango, Guatemala",
+      "price_aud": "36.00",
+      "process": "Washed",
+      "varietal": "Pacamara",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Market Lane",
       "bean_name": "Lomaverde",
       "url": "https://marketlane.com.au/collections/filter-beans/products/lomaverde-filter-beans",
       "roast_profile": "filter",
@@ -888,6 +864,18 @@
       "price_aud": "30.00",
       "process": "Washed",
       "varietal": "Chiroso",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Market Lane",
+      "bean_name": "Nkara Women's Coffee",
+      "url": "https://marketlane.com.au/collections/espresso-beans/products/nkara",
+      "roast_profile": "espresso",
+      "origin": "Northern Province, Rwanda",
+      "price_aud": "24.00",
+      "process": "Washed",
+      "varietal": "Red Bourbon",
       "flavour_profile": "",
       "is_new": false
     },
@@ -1475,6 +1463,18 @@
       "origin": "",
       "price_aud": "22.50",
       "process": "",
+      "varietal": "",
+      "flavour_profile": "",
+      "is_new": false
+    },
+    {
+      "roaster": "Reuben Hills",
+      "bean_name": "Colombia, El Progreso",
+      "url": "https://www.reubenhills.com.au/products/colombia-el-progreso-1",
+      "roast_profile": "filter",
+      "origin": "Colombia",
+      "price_aud": "25.50",
+      "process": "Washed",
       "varietal": "",
       "flavour_profile": "",
       "is_new": false
